@@ -3,7 +3,7 @@
   "status": "pass",
   "measured": {
     "maxHtmlBytes": 43116,
-    "siteCssBytes": 43797,
+    "siteCssBytes": 46992,
     "siteJsBytes": 23540,
     "largestResponsiveImageBytes": 366596,
     "maxMissingImageDimensions": 0,
