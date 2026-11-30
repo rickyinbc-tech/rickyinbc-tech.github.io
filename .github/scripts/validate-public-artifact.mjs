@@ -10,6 +10,9 @@ import {
   FEATURE_IMAGE_SIZES,
   GALLERY_IMAGE_SIZES,
   HERO_IMAGE_SIZES,
+  MILESTONE_PLATE_IMAGE_SIZES,
+  heroImageSizes,
+  milestonePlateImageTags,
   MODAL_IMAGE_SIZES,
   NATURAL_WIDTH_AVIF_FAMILIES,
   PHOTO_RESOLUTION_MANIFEST,
@@ -427,11 +430,16 @@ for (const document of documents.values()) {
       errors.push(`${relative}: feature image sizes differs from the responsive-image policy`);
     }
   }
+  for (const tag of milestonePlateImageTags(html)) {
+    if (attribute(tag, "sizes") !== MILESTONE_PLATE_IMAGE_SIZES) {
+      errors.push(`${relative}: milestone image sizes differs from the responsive-image policy`);
+    }
+  }
   if (!/<body\b[^>]*class=["'][^"']*\bartwork-page\b/i.test(html)) {
     const heroPicture = html.match(/<picture\b[^>]*class=["'][^"']*\bhero-media\b[^"']*["'][^>]*>[\s\S]*?<\/picture>/i)?.[0] || "";
     if (heroPicture) {
       for (const match of heroPicture.matchAll(/<(?:source|img)\b[^>]*>/gi)) {
-        if (attribute(match[0], "sizes") !== HERO_IMAGE_SIZES) {
+        if (attribute(match[0], "sizes") !== heroImageSizes(html)) {
           errors.push(`${relative}: hero image sizes differs from the responsive-image policy`);
         }
       }

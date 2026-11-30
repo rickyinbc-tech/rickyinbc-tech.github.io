@@ -7,6 +7,9 @@ import {
   FEATURE_IMAGE_SIZES,
   GALLERY_IMAGE_SIZES,
   HERO_IMAGE_SIZES,
+  MILESTONE_PLATE_IMAGE_SIZES,
+  heroImageSizes,
+  milestonePlateImageTags,
   MODAL_IMAGE_SIZES,
   NATURAL_WIDTH_AVIF_FAMILIES,
   PHOTO_RESOLUTION_MANIFEST,
@@ -208,11 +211,16 @@ for (const file of await htmlFiles()) {
       errors.push(`${relative}: feature image sizes does not match the rendered split layout`);
     }
   }
+  for (const tag of milestonePlateImageTags(html)) {
+    if (attribute(tag, "sizes") !== MILESTONE_PLATE_IMAGE_SIZES) {
+      errors.push(`${relative}: milestone image sizes does not match the rendered layout`);
+    }
+  }
   if (!/<body\b[^>]*class=["'][^"']*\bartwork-page\b/i.test(html)) {
     const heroPicture = html.match(/<picture\b[^>]*class=["'][^"']*\bhero-media\b[^"']*["'][^>]*>[\s\S]*?<\/picture>/i)?.[0] || "";
     if (heroPicture) {
       for (const match of heroPicture.matchAll(/<(?:source|img)\b[^>]*>/gi)) {
-        if (attribute(match[0], "sizes") !== HERO_IMAGE_SIZES) {
+        if (attribute(match[0], "sizes") !== heroImageSizes(html)) {
           errors.push(`${relative}: hero image sizes does not match the rendered split layout`);
         }
       }
@@ -866,8 +874,15 @@ if (!/\.hero\.has-semantic-media\s*\{[\s\S]*?padding-top:\s*0/i.test(siteCss)) {
 for (const marker of ["addMobileNavigation", "markCurrentNavigation", "aria-expanded", "is-menu-open", "aria-pressed", "filterStatusLabel", "MODAL_IMAGE_SIZES", "responsiveSrcset"]) {
   if (!(siteJs + navigationJs).includes(marker)) errors.push(`accessible interaction contract lacks ${marker}`);
 }
-for (const marker of ["--accent: #27666b", "--muted: #516268"]) {
+// One token set: signboard-red accent text and muted grey, both readable on silver paper.
+for (const marker of ["--accent: #b4232b", "--muted: #4d585c"]) {
   if (!siteCss.includes(marker)) errors.push(`resilient accessibility stylesheet lacks ${marker}`);
+}
+for (const token of ["--accent", "--muted", "--paper", "--ink", "--darkroom"]) {
+  if ((siteCss.match(new RegExp(`${token}:`, "g")) || []).length !== 1) errors.push(`design token ${token} must be defined exactly once`);
+}
+if (/\.artwork-figure\s*\{[^}]*position:\s*sticky/i.test(siteCss)) {
+  errors.push("artwork photograph must scroll with its record; a sticky figure slides over the text");
 }
 const implementedEvents = new Set(Array.from(siteJs.matchAll(/trackEvent\(["']([a-z0-9_]+)["']/g), (match) => match[1]));
 for (const eventName of measurementGovernance.events || []) {
@@ -903,8 +918,8 @@ for (const photo of PHOTO_RESOLUTION_MANIFEST.photos || []) {
     errors.push(`${photo.source}: responsive image family lacks the governed 720px mobile candidate`);
   }
 }
-if (imageInventory.summary?.uniquePrimarySources !== 67) {
-  errors.push("image inventory must group the 67 displayed photographs by canonical family");
+if (imageInventory.summary?.uniquePrimarySources !== 68) {
+  errors.push("image inventory must group the 68 displayed photographs by canonical family");
 }
 if (performanceReport.status !== "pass" || performanceReport.measured?.maxMissingImageDimensions !== 0 || performanceReport.measured?.maxMissingImageSizes !== 0) {
   errors.push("performance governance report does not pass");

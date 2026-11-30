@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "summary": {
     "pages": 184,
-    "uniquePrimarySources": 67,
-    "imageUses": 680,
+    "uniquePrimarySources": 68,
+    "imageUses": 674,
     "missingDimensions": 0,
     "missingSizes": 0
   },
@@ -28,8 +28,8 @@
         1920
       ],
       "responsiveUses": 0,
-      "lazyUses": 3,
-      "eagerUses": 0,
+      "lazyUses": 0,
+      "eagerUses": 3,
       "resolutionStatus": "genuine-higher-original",
       "sourceWidth": 1920,
       "sourceHeight": 1080
@@ -69,6 +69,7 @@
     {
       "source": "/assets/art/bank-of-china-light-trails.jpg",
       "pages": [
+        "index.html",
         "selected-works/index.html",
         "series/city-light/index.html",
         "series/index.html",
@@ -76,13 +77,17 @@
         "works/cranes-and-towers/index.html",
         "works/dragon-night-festival/index.html",
         "works/hong-kong-urban-light-studies/index.html",
+        "zh-hans/index.html",
         "zh-hans/series/city-light/index.html",
+        "zh-hans/series/index.html",
         "zh-hans/works/bank-of-china-light-trails/index.html",
         "zh-hans/works/cranes-and-towers/index.html",
         "zh-hans/works/dragon-night-festival/index.html",
         "zh-hans/works/hong-kong-urban-light-studies/index.html",
         "zh-hans/works/index.html",
+        "zh-hant/index.html",
         "zh-hant/series/city-light/index.html",
+        "zh-hant/series/index.html",
         "zh-hant/works/bank-of-china-light-trails/index.html",
         "zh-hant/works/cranes-and-towers/index.html",
         "zh-hant/works/dragon-night-festival/index.html",
@@ -91,9 +96,10 @@
       ],
       "deliverySources": [
         "/assets/art/bank-of-china-light-trails.jpg",
-        "/assets/optimized-v2/art/bank-of-china-light-trails-1200.webp"
+        "/assets/optimized-v2/art/bank-of-china-light-trails-1200.webp",
+        "/assets/optimized-v2/art/bank-of-china-light-trails-1280.webp"
       ],
-      "uses": 19,
+      "uses": 24,
       "altVariants": [
         "Hong Kong light trails and skyscrapers at night.",
         "Hong Kong light trails at night.",
@@ -105,8 +111,8 @@
       "declaredWidths": [
         1280
       ],
-      "responsiveUses": 19,
-      "lazyUses": 16,
+      "responsiveUses": 24,
+      "lazyUses": 21,
       "eagerUses": 3,
       "resolutionStatus": "genuine-source-adequate",
       "sourceWidth": 1280,
@@ -159,20 +165,17 @@
       "source": "/assets/art/blue-hour-cormorant-fishermen.jpg",
       "pages": [
         "selected-works/index.html",
-        "series/index.html",
         "series/ritual/index.html",
         "works/blue-hour-river-stage/index.html",
         "works/night-fishermen/index.html",
         "works/terraces-at-golden-hour/index.html",
         "works/village-ritual-photography/index.html",
-        "zh-hans/series/index.html",
         "zh-hans/series/ritual/index.html",
         "zh-hans/works/blue-hour-river-stage/index.html",
         "zh-hans/works/index.html",
         "zh-hans/works/night-fishermen/index.html",
         "zh-hans/works/terraces-at-golden-hour/index.html",
         "zh-hans/works/village-ritual-photography/index.html",
-        "zh-hant/series/index.html",
         "zh-hant/series/ritual/index.html",
         "zh-hant/works/blue-hour-river-stage/index.html",
         "zh-hant/works/index.html",
@@ -184,12 +187,11 @@
         "/assets/art/blue-hour-cormorant-fishermen.jpg",
         "/assets/optimized-v2/art/blue-hour-cormorant-fishermen-800.webp"
       ],
-      "uses": 26,
+      "uses": 21,
       "altVariants": [
         "Cormorant fishermen on a river at blue hour with warm lamps reflected in the water.",
         "Cormorant fishermen on bamboo rafts in blue light.",
         "Cormorant fishermen on bamboo rafts under blue evening light.",
-        "Cormorant fishermen on bamboo rafts under deep blue evening light.",
         "蓝调暮色中，鸬鹚、渔民与暖色灯火分布在河面竹筏上。",
         "蓝调暮色中，鸬鹚渔民站在竹筏上。",
         "藍調暮色中，鸕鶿漁民站在竹筏上。",
@@ -198,9 +200,9 @@
       "declaredWidths": [
         800
       ],
-      "responsiveUses": 26,
-      "lazyUses": 17,
-      "eagerUses": 9,
+      "responsiveUses": 21,
+      "lazyUses": 15,
+      "eagerUses": 6,
       "resolutionStatus": "source-limited-with-display-resample",
       "sourceWidth": 800,
       "sourceHeight": 519,
@@ -385,7 +387,6 @@
     {
       "source": "/assets/art/coil-field-monochrome.jpg",
       "pages": [
-        "awards-recognition/index.html",
         "index.html",
         "selected-works/index.html",
         "series/ritual/index.html",
@@ -393,7 +394,6 @@
         "works/cranes-and-towers/index.html",
         "works/monochrome-documentary/index.html",
         "works/terraces-at-golden-hour/index.html",
-        "zh-hans/awards/index.html",
         "zh-hans/index.html",
         "zh-hans/series/ritual/index.html",
         "zh-hans/works/coil-field/index.html",
@@ -401,7 +401,6 @@
         "zh-hans/works/index.html",
         "zh-hans/works/monochrome-documentary/index.html",
         "zh-hans/works/terraces-at-golden-hour/index.html",
-        "zh-hant/awards/index.html",
         "zh-hant/index.html",
         "zh-hant/series/ritual/index.html",
         "zh-hant/works/coil-field/index.html",
@@ -412,13 +411,11 @@
       ],
       "deliverySources": [
         "/assets/art/coil-field-monochrome.jpg",
-        "/assets/optimized-v2/art/coil-field-monochrome-1200.webp",
-        "/assets/optimized-v2/art/coil-field-monochrome-1800.webp"
+        "/assets/optimized-v2/art/coil-field-monochrome-1200.webp"
       ],
-      "uses": 27,
+      "uses": 24,
       "altVariants": [
         "A worker among repeated coils in a monochrome industrial landscape.",
-        "A worker bends among repeating circular coils in Ricky Kwok’s award-winning photograph 整整有條.",
         "A worker bends among repeating circular coils in the award-winning photograph 整整有條.",
         "A worker bends among rows of repeating circular coils in the award-winning photograph 整整有條.",
         "Monochrome photograph of a worker surrounded by many circular coils laid out in rows.",
@@ -432,9 +429,9 @@
       "declaredWidths": [
         1800
       ],
-      "responsiveUses": 24,
+      "responsiveUses": 21,
       "lazyUses": 15,
-      "eagerUses": 12,
+      "eagerUses": 9,
       "resolutionStatus": "genuine-higher-original",
       "sourceWidth": 1800,
       "sourceHeight": 1169
@@ -595,16 +592,19 @@
     {
       "source": "/assets/art/fire-dragon-procession.jpg",
       "pages": [
+        "index.html",
         "series/ritual/index.html",
         "works/dragon-night-festival/index.html",
         "works/hong-kong-urban-light-studies/index.html",
         "works/street-procession/index.html",
         "works/village-ritual-photography/index.html",
+        "zh-hans/index.html",
         "zh-hans/series/ritual/index.html",
         "zh-hans/works/dragon-night-festival/index.html",
         "zh-hans/works/hong-kong-urban-light-studies/index.html",
         "zh-hans/works/street-procession/index.html",
         "zh-hans/works/village-ritual-photography/index.html",
+        "zh-hant/index.html",
         "zh-hant/series/ritual/index.html",
         "zh-hant/works/dragon-night-festival/index.html",
         "zh-hant/works/hong-kong-urban-light-studies/index.html",
@@ -615,7 +615,7 @@
         "/assets/art/fire-dragon-procession.jpg",
         "/assets/optimized-v2/art/fire-dragon-procession-1200.webp"
       ],
-      "uses": 15,
+      "uses": 18,
       "altVariants": [
         "A fire dragon procession moving through a Hong Kong street at night.",
         "Crowded Hong Kong night festival with a fire dragon procession and smoke.",
@@ -626,8 +626,8 @@
       "declaredWidths": [
         1280
       ],
-      "responsiveUses": 15,
-      "lazyUses": 12,
+      "responsiveUses": 18,
+      "lazyUses": 15,
       "eagerUses": 3,
       "resolutionStatus": "genuine-source-adequate",
       "sourceWidth": 1280,
@@ -696,6 +696,7 @@
     {
       "source": "/assets/art/flower-impact.jpg",
       "pages": [
+        "index.html",
         "selected-works/index.html",
         "series/collision/index.html",
         "works/breaking-point/index.html",
@@ -703,6 +704,7 @@
         "works/flower-impact/index.html",
         "works/shunkan-instant/index.html",
         "works/studio-collision-studies/index.html",
+        "zh-hans/index.html",
         "zh-hans/series/collision/index.html",
         "zh-hans/works/breaking-point/index.html",
         "zh-hans/works/color-burst/index.html",
@@ -710,6 +712,7 @@
         "zh-hans/works/index.html",
         "zh-hans/works/shunkan-instant/index.html",
         "zh-hans/works/studio-collision-studies/index.html",
+        "zh-hant/index.html",
         "zh-hant/series/collision/index.html",
         "zh-hant/works/breaking-point/index.html",
         "zh-hant/works/color-burst/index.html",
@@ -722,7 +725,7 @@
         "/assets/art/flower-impact.jpg",
         "/assets/optimized-v2/art/flower-impact-1200.webp"
       ],
-      "uses": 21,
+      "uses": 24,
       "altVariants": [
         "A flower breaking into petals and fragments against a black background.",
         "A pink flower bursting apart with fragments moving through black space.",
@@ -734,8 +737,8 @@
       "declaredWidths": [
         1280
       ],
-      "responsiveUses": 21,
-      "lazyUses": 18,
+      "responsiveUses": 24,
+      "lazyUses": 21,
       "eagerUses": 3,
       "resolutionStatus": "genuine-source-adequate",
       "sourceWidth": 1280,
@@ -745,7 +748,6 @@
       "source": "/assets/art/green-orb-water-study.jpg",
       "pages": [
         "artist-statement/index.html",
-        "index.html",
         "journal/index.html",
         "selected-works/index.html",
         "series/collision/index.html",
@@ -754,7 +756,6 @@
         "works/magenta-collision/index.html",
         "works/orange-droplet/index.html",
         "works/studio-collision-studies/index.html",
-        "zh-hans/index.html",
         "zh-hans/journal/index.html",
         "zh-hans/series/collision/index.html",
         "zh-hans/works/blue-column/index.html",
@@ -763,7 +764,6 @@
         "zh-hans/works/magenta-collision/index.html",
         "zh-hans/works/orange-droplet/index.html",
         "zh-hans/works/studio-collision-studies/index.html",
-        "zh-hant/index.html",
         "zh-hant/journal/index.html",
         "zh-hant/series/collision/index.html",
         "zh-hant/works/blue-column/index.html",
@@ -778,7 +778,7 @@
         "/assets/optimized-v2/art/green-orb-water-study-1200.webp",
         "/assets/optimized-v2/art/green-orb-water-study-1280.webp"
       ],
-      "uses": 28,
+      "uses": 25,
       "altVariants": [
         "A dark green water droplet hovering above a liquid surface against a bright green field.",
         "A dark green water droplet hovering over a liquid surface.",
@@ -788,15 +788,13 @@
         "亮绿色背景前，深绿色水滴悬在液面上方。",
         "深綠色水滴懸於液面上方",
         "深綠色水滴懸於液面上方，置於明亮綠色背景前。",
-        "深綠色水滴懸於液面之上",
-        "深绿色水滴悬于液面上方",
-        "深绿色水滴悬于液面之上"
+        "深绿色水滴悬于液面上方"
       ],
       "declaredWidths": [
         1280
       ],
-      "responsiveUses": 27,
-      "lazyUses": 24,
+      "responsiveUses": 24,
+      "lazyUses": 21,
       "eagerUses": 4,
       "resolutionStatus": "genuine-source-adequate",
       "sourceWidth": 1280,
@@ -811,11 +809,13 @@
         "works/dragon-night-festival/index.html",
         "works/night-fishermen/index.html",
         "works/village-ritual-photography/index.html",
+        "zh-hans/series/index.html",
         "zh-hans/series/ritual/index.html",
         "zh-hans/works/blue-hour-river-stage/index.html",
         "zh-hans/works/dragon-night-festival/index.html",
         "zh-hans/works/night-fishermen/index.html",
         "zh-hans/works/village-ritual-photography/index.html",
+        "zh-hant/series/index.html",
         "zh-hant/series/ritual/index.html",
         "zh-hant/works/blue-hour-river-stage/index.html",
         "zh-hant/works/dragon-night-festival/index.html",
@@ -824,9 +824,10 @@
       ],
       "deliverySources": [
         "/assets/art/hearth-ritual.jpg",
-        "/assets/optimized-v2/art/hearth-ritual-1000.webp"
+        "/assets/optimized-v2/art/hearth-ritual-1000.webp",
+        "/assets/optimized-v2/art/hearth-ritual-1200.webp"
       ],
-      "uses": 16,
+      "uses": 18,
       "altVariants": [
         "Women around a fire.",
         "Women cooking around a hearth in a dark wooden room.",
@@ -837,9 +838,9 @@
       "declaredWidths": [
         1800
       ],
-      "responsiveUses": 13,
-      "lazyUses": 13,
-      "eagerUses": 3,
+      "responsiveUses": 15,
+      "lazyUses": 12,
+      "eagerUses": 6,
       "resolutionStatus": "genuine-higher-original",
       "sourceWidth": 1800,
       "sourceHeight": 1168
@@ -894,30 +895,24 @@
     {
       "source": "/assets/art/hong-kong-fisheye-street.jpg",
       "pages": [
-        "index.html",
         "series/city-light/index.html",
-        "zh-hans/index.html",
         "zh-hans/series/city-light/index.html",
-        "zh-hant/index.html",
         "zh-hant/series/city-light/index.html"
       ],
       "deliverySources": [
         "/assets/optimized-v2/art/hong-kong-fisheye-street-1200.webp"
       ],
-      "uses": 6,
+      "uses": 3,
       "altVariants": [
         "Fisheye Hong Kong street.",
-        "Fisheye view of a Hong Kong street under a dramatic evening sky.",
         "魚眼視角下的香港街道與戲劇性的黃昏天空。",
-        "魚眼視角下的香港街道與黃昏天空",
-        "鱼眼视角下的香港街道与黄昏天空",
         "鱼眼视角下，香港街道与建筑围绕黄昏天空弯曲。"
       ],
       "declaredWidths": [
         1280
       ],
-      "responsiveUses": 6,
-      "lazyUses": 6,
+      "responsiveUses": 3,
+      "lazyUses": 3,
       "eagerUses": 0,
       "resolutionStatus": "genuine-source-adequate",
       "sourceWidth": 1280,
@@ -926,18 +921,21 @@
     {
       "source": "/assets/art/horse-racing-pack.jpg",
       "pages": [
+        "index.html",
         "selected-works/index.html",
         "series/motion/index.html",
         "works/sport-abstraction/index.html",
         "works/start-sequence/index.html",
         "works/swimming-in-motion/index.html",
         "works/the-pack/index.html",
+        "zh-hans/index.html",
         "zh-hans/series/motion/index.html",
         "zh-hans/works/index.html",
         "zh-hans/works/sport-abstraction/index.html",
         "zh-hans/works/start-sequence/index.html",
         "zh-hans/works/swimming-in-motion/index.html",
         "zh-hans/works/the-pack/index.html",
+        "zh-hant/index.html",
         "zh-hant/series/motion/index.html",
         "zh-hant/works/index.html",
         "zh-hant/works/sport-abstraction/index.html",
@@ -949,7 +947,7 @@
         "/assets/art/horse-racing-pack.jpg",
         "/assets/optimized-v2/art/horse-racing-pack-1200.webp"
       ],
-      "uses": 18,
+      "uses": 21,
       "altVariants": [
         "A pack of racehorses and jockeys turning tightly on a dirt track.",
         "A tightly grouped pack of racehorses turning on a track.",
@@ -961,24 +959,48 @@
       "declaredWidths": [
         1800
       ],
-      "responsiveUses": 18,
-      "lazyUses": 15,
+      "responsiveUses": 21,
+      "lazyUses": 18,
       "eagerUses": 3,
       "resolutionStatus": "genuine-higher-original",
       "sourceWidth": 1800,
       "sourceHeight": 1169
     },
     {
+      "source": "/assets/art/li-river-mist.jpg",
+      "pages": [
+        "journal/index.html",
+        "zh-hans/journal/index.html",
+        "zh-hant/journal/index.html"
+      ],
+      "deliverySources": [
+        "/assets/optimized-v2/art/li-river-mist-1280.webp"
+      ],
+      "uses": 3,
+      "altVariants": [
+        "A small boat crosses a still river beneath mist-covered karst peaks.",
+        "薄雾中的喀斯特山峰下，一艘小船划过平静河面。",
+        "薄霧中的喀斯特山峰下，一艘小船劃過平靜河面。"
+      ],
+      "declaredWidths": [
+        1280
+      ],
+      "responsiveUses": 3,
+      "lazyUses": 0,
+      "eagerUses": 3,
+      "resolutionStatus": "genuine-source-adequate",
+      "sourceWidth": 1280,
+      "sourceHeight": 583
+    },
+    {
       "source": "/assets/art/light-encroached-homes.jpg",
       "pages": [
         "awards-recognition/index.html",
         "index.html",
-        "journal/index.html",
         "projects/hong-kong-light-pollution/index.html",
         "projects/index.html",
         "selected-works/index.html",
         "series/city-light/index.html",
-        "series/index.html",
         "works/bank-of-china-light-trails/index.html",
         "works/cranes-and-towers/index.html",
         "works/hong-kong-urban-light-studies/index.html",
@@ -990,7 +1012,6 @@
         "zh-hans/projects/hong-kong-light-pollution/index.html",
         "zh-hans/projects/index.html",
         "zh-hans/series/city-light/index.html",
-        "zh-hans/series/index.html",
         "zh-hans/works/bank-of-china-light-trails/index.html",
         "zh-hans/works/cranes-and-towers/index.html",
         "zh-hans/works/hong-kong-urban-light-studies/index.html",
@@ -1003,7 +1024,6 @@
         "zh-hant/projects/hong-kong-light-pollution/index.html",
         "zh-hant/projects/index.html",
         "zh-hant/series/city-light/index.html",
-        "zh-hant/series/index.html",
         "zh-hant/works/bank-of-china-light-trails/index.html",
         "zh-hant/works/cranes-and-towers/index.html",
         "zh-hant/works/hong-kong-urban-light-studies/index.html",
@@ -1016,9 +1036,8 @@
         "/assets/optimized-v2/art/light-encroached-homes-1200.webp",
         "/assets/optimized-v2/art/light-encroached-homes-1280.webp"
       ],
-      "uses": 48,
+      "uses": 40,
       "altVariants": [
-        "Fisheye photograph of Hong Kong neon signs and residential buildings.",
         "Fisheye view of illuminated Hong Kong signboards and residential buildings surrounding the night sky.",
         "Hong Kong neon signs and residential buildings surrounding a dark sky.",
         "Hong Kong neon signs surrounding dark sky.",
@@ -1029,21 +1048,19 @@
         "Low-angle fisheye photograph of illuminated signs and residential buildings in Mong Kok at night.",
         "Low-angle fisheye view of illuminated signs and residential buildings around the Mong Kok night sky.",
         "《光染民居》完整构图：旺角招牌与住宅围绕夜空",
-        "《光染民居》：旺角住宅与夜间招牌环绕天空",
         "低角度魚眼影像中，旺角夜空四周是發光招牌與住宅樓宇。",
         "低角度魚眼影像中，旺角發光招牌與住宅樓宇圍繞夜空。",
         "低角度魚眼影像，旺角夜空四周是發光廣告招牌與住宅樓宇。",
         "低角度鱼眼影像中，旺角发光招牌与住宅楼宇围绕夜空。",
         "低角度鱼眼影像，旺角夜空四周是发光广告招牌与住宅楼宇。",
-        "旺角住宅與夜間招牌在魚眼視角中環繞天空。",
         "旺角招牌与住宅围绕夜空的鱼眼影像",
         "旺角招牌與住宅圍繞夜空的魚眼影像"
       ],
       "declaredWidths": [
         1280
       ],
-      "responsiveUses": 48,
-      "lazyUses": 28,
+      "responsiveUses": 40,
+      "lazyUses": 20,
       "eagerUses": 20,
       "resolutionStatus": "genuine-source-adequate",
       "sourceWidth": 1280,
@@ -1301,7 +1318,6 @@
     {
       "source": "/assets/art/swimming-motion.jpg",
       "pages": [
-        "index.html",
         "selected-works/index.html",
         "series/index.html",
         "series/motion/index.html",
@@ -1309,7 +1325,6 @@
         "works/start-sequence/index.html",
         "works/swimming-in-motion/index.html",
         "works/the-pack/index.html",
-        "zh-hans/index.html",
         "zh-hans/series/index.html",
         "zh-hans/series/motion/index.html",
         "zh-hans/works/index.html",
@@ -1317,7 +1332,6 @@
         "zh-hans/works/start-sequence/index.html",
         "zh-hans/works/swimming-in-motion/index.html",
         "zh-hans/works/the-pack/index.html",
-        "zh-hant/index.html",
         "zh-hant/series/index.html",
         "zh-hant/series/motion/index.html",
         "zh-hant/works/index.html",
@@ -1331,7 +1345,7 @@
         "/assets/optimized-v2/art/swimming-motion-1200.webp",
         "/assets/optimized-v2/art/swimming-motion-1280.webp"
       ],
-      "uses": 30,
+      "uses": 27,
       "altVariants": [
         "Blurred swimmers across a pool.",
         "Blurred swimmers moving across a pool.",
@@ -1341,15 +1355,13 @@
         "多名泳手在泳池中化成層疊色彩與水花。",
         "多名泳手被动态模糊化成泳池上的绘画般线条。",
         "多名泳手被动态模糊化成蓝绿色泳池上的层叠色彩与水花。",
-        "多名泳手被動態模糊化成泳池上的繪畫般線條。",
-        "游泳者化成层叠色彩与水花",
-        "游泳者化成層疊色彩與水花"
+        "多名泳手被動態模糊化成泳池上的繪畫般線條。"
       ],
       "declaredWidths": [
         1280
       ],
-      "responsiveUses": 30,
-      "lazyUses": 21,
+      "responsiveUses": 27,
+      "lazyUses": 18,
       "eagerUses": 9,
       "resolutionStatus": "genuine-source-adequate",
       "sourceWidth": 1280,

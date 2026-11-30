@@ -31,15 +31,24 @@ the existing Cloudflare edge worker; local preview does not publish changes.
   viewed on a darkroom ground (homepage opening, artwork stage, viewer); the
   homepage selection and gallery use justified rows set from each image's own
   width and height, so frames are never letterboxed or cropped.
-- `assets/fonts/`: self-hosted Newsreader display face (SIL OFL 1.1, licence
-  alongside) used for Latin headings; system fonts remain the body text.
+- `assets/fonts/`: self-hosted Newsreader display face, roman and italic (SIL
+  OFL 1.1, licence alongside). Roman sets Latin headings; italic sets
+  photograph titles as gallery labels. System fonts remain the body text, and
+  Chinese headings name the serif faces installed on macOS, Windows and Android.
+- `assets/site.css` is one set: tokens are defined once in the first `:root`
+  block, signboard red is the only accent and amber is used for keyboard focus
+  on dark ground. Add rules beside the component they belong to instead of
+  appending override layers.
 - `.github/scripts/site-shell.mjs`: common navigation, language links and footer.
 - `.github/scripts/sync-archive-navigation.mjs`: multilingual search aliases,
   artwork sequence data and static previous/next links. It derives titles from
   the existing translated artwork pages and order from the curated gallery and
   principal series pages.
 - `.github/scripts/responsive-image-policy.mjs`: responsive sizes and existing
-  governed image variants. Originals are preserved.
+  governed image variants. Originals are preserved. Each layout slot has its
+  own `sizes` string (homepage opening, selection plate, portrait, pair and
+  half cards, milestone plate, series covers); change the string whenever a
+  slot's rendered width changes.
 - `index.html`, `selected-works/`, `series/`, `works/`, `biography/` and the two
   `zh-*` directories: original editorial content and translations.
 
@@ -49,9 +58,13 @@ sitemaps and governance inventories. `npm run build:public` produces `_site/`.
 
 ## Browsing contract
 
-The homepage photograph has a caption, a link to its artwork record and an
-optional enlarged view. The series shortcut jumps to the four principal series.
-The opening image preserves its composition and scales with the viewport height.
+The homepage photograph takes about two-thirds of a wide screen beside the name.
+It has a caption, a link to its artwork record, its award line with a link to
+the light-pollution project, and an optional enlarged view. The opening image
+preserves its composition and scales with the viewport height, never beyond its
+own 1280px source width. Below it: seven selected photographs, the 2014
+milestone photograph across the darkroom wall, recognition as five figures, the
+four series (each with its photograph count) and a short introduction.
 
 The gallery is a selection of twelve photographs, rather than the entire
 archive. Its four filter hashes (`#ritual`, `#collision`, `#motion`,
@@ -65,6 +78,10 @@ are saved only in this browser tab's session storage. Both the explicit return
 link and browser Back restore the gallery; URL state still works if storage is
 blocked. Direct artwork visits return to the gallery. Canonical artwork URLs,
 translations and social metadata retain their established addresses.
+
+An artwork photograph scrolls with its record; it is never sticky. Unconfirmed
+facts are left out of the fact list, and record-keeping caveats sit in a
+"Record notes" disclosure beneath the description.
 
 Previous/next links follow the displayed permanent-artwork order of the source
 collection. A direct visit uses its principal series; governed works absent

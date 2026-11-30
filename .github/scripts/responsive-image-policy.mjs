@@ -5,14 +5,25 @@ export const FEATURE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-
 // viewport height (landscape frames are at most ~1.6:1, so height bounds width).
 export const ARTWORK_FIGURE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 60px), (max-width: 900px) calc(96vw - 64px), min(calc(96vw - 64px), 1164px, calc((100vh - 380px) * 1.6))";
 export const HERO_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 979px) calc(100vw - 64px), (max-width: 1464px) calc(66vw - 69px), 860px";
+// The homepage opening gives the photograph about two-thirds of the screen: the
+// image column is 2.4 of 3.4 parts beside the name, capped by viewport height
+// and by the photograph's own 1280px source width.
+export const HOME_HERO_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 979px) calc(100vw - 64px), (max-width: 1823px) calc(70.6vw - 74px), 1214px";
+export function heroImageSizes(html) {
+  return /<body\b[^>]*class=["'][^"']*\bhome\b/i.test(html) ? HOME_HERO_IMAGE_SIZES : HERO_IMAGE_SIZES;
+}
+// The homepage milestone photograph hangs across the content width.
+export const MILESTONE_PLATE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc(100vw - 64px), 1220px";
 export const GALLERY_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 96px) / 2), 594px";
 // Homepage series frames render two per row (one per row on phones).
 export const HOME_SERIES_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 96px) / 2), 594px";
 export const WORK_CARD_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1099px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
 // Homepage selection: an editorial sequence whose card roles set the rendered
-// width (lead plates ~70%, the portrait ~30%, collision pair half-width on phones).
+// width (lead plates ~70%, the portrait ~30%, collision pair half-width on phones,
+// and a closing pair at half width each).
 export const HOME_PLATE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) * 0.7), 834px";
 export const HOME_PORTRAIT_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) * 0.31), 364px";
+export const HOME_HALF_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) / 2), 598px";
 export const HOME_PAIR_IMAGE_SIZES = "(max-width: 379px) calc(100vw - 36px), (max-width: 640px) calc((100vw - 52px) / 2), (max-width: 1099px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
 export function workCardImageSizes(html, block) {
   if (/class="gallery-page"/.test(html)) return GALLERY_IMAGE_SIZES;
@@ -21,6 +32,7 @@ export function workCardImageSizes(html, block) {
     if (/\bplate\b/.test(classes)) return HOME_PLATE_IMAGE_SIZES;
     if (/\bportrait\b/.test(classes)) return HOME_PORTRAIT_IMAGE_SIZES;
     if (/\bpair\b/.test(classes)) return HOME_PAIR_IMAGE_SIZES;
+    if (/\bhalf\b/.test(classes)) return HOME_HALF_IMAGE_SIZES;
   }
   return WORK_CARD_IMAGE_SIZES;
 }
@@ -206,6 +218,7 @@ export const NATURAL_WIDTH_AVIF_FAMILIES = photos.flatMap((photo) => {
 
 const FEATURE_IMAGE_BLOCK = /<div\b[^>]*class=["'][^"']*\bfeature-image\b[^"']*["'][^>]*>\s*<img\b[^>]*>/gi;
 const ARTWORK_FIGURE_IMAGE_BLOCK = /<figure\b[^>]*class=["'][^"']*\bartwork-figure\b[^"']*["'][^>]*>\s*<div\b[^>]*class=["'][^"']*\bfeature-image\b[^"']*["'][^>]*>\s*<img\b[^>]*>/gi;
+const MILESTONE_PLATE_IMAGE_BLOCK = /<figure\b[^>]*class=["'][^"']*\bmilestone-plate\b[^"']*["'][^>]*>\s*<img\b[^>]*>/gi;
 const HERO_PICTURE_BLOCK = /<picture\b[^>]*class=["'][^"']*\bhero-media\b[^"']*["'][^>]*>[\s\S]*?<\/picture>/gi;
 const WORK_CARD_IMAGE_BLOCK = /<(?:article|a|button)\b[^>]*class=["'][^"']*\bwork-card\b(?!-)[^"']*["'][^>]*>[\s\S]*?<img\b[^>]*>/gi;
 const SUPPORT_CARD_IMAGE_BLOCK = /<(?:article|a|figure|div)\b[^>]*class=["'][^"']*\b(?:source-card|proof-card|series)\b(?!-)[^"']*["'][^>]*>[\s\S]*?<img\b[^>]*>/gi;
@@ -215,6 +228,12 @@ const SOURCE_CARD_BLOCK = /<article\b[^>]*class=["'][^"']*\bsource-card\b[^"']*[
 
 export function artworkFigureImageTags(html) {
   return [...html.matchAll(ARTWORK_FIGURE_IMAGE_BLOCK)]
+    .map((match) => match[0].match(/<img\b[^>]*>/i)?.[0])
+    .filter(Boolean);
+}
+
+export function milestonePlateImageTags(html) {
+  return [...html.matchAll(MILESTONE_PLATE_IMAGE_BLOCK)]
     .map((match) => match[0].match(/<img\b[^>]*>/i)?.[0])
     .filter(Boolean);
 }
@@ -338,6 +357,7 @@ export function normalizeResponsiveImages(html) {
 
   normalized = normalizeContextSizes(normalized, FEATURE_IMAGE_BLOCK, FEATURE_IMAGE_SIZES);
   normalized = normalizeContextSizes(normalized, ARTWORK_FIGURE_IMAGE_BLOCK, ARTWORK_FIGURE_IMAGE_SIZES);
+  normalized = normalizeContextSizes(normalized, MILESTONE_PLATE_IMAGE_BLOCK, MILESTONE_PLATE_IMAGE_SIZES);
   {
     const page = normalized;
     normalized = normalized.replace(WORK_CARD_IMAGE_BLOCK, (block) => block.replace(
@@ -356,8 +376,9 @@ export function normalizeResponsiveImages(html) {
   normalized = normalizeArchivePictures(normalized);
 
   if (!/<body\b[^>]*class=["'][^"']*\bartwork-page\b/i.test(normalized)) {
+    const heroSizes = heroImageSizes(normalized);
     normalized = normalized.replace(HERO_PICTURE_BLOCK, (block) => {
-      let picture = block.replace(/\bsizes=(["'])[^"']*\1/gi, `sizes="${HERO_IMAGE_SIZES}"`);
+      let picture = block.replace(/\bsizes=(["'])[^"']*\1/gi, `sizes="${heroSizes}"`);
       const sourcePhoto = photoForReference(
         picture.match(/<img\b[^>]*\bsrc=(["'])([^"']+)\1/i)?.[2] || "",
       );
@@ -372,7 +393,7 @@ export function normalizeResponsiveImages(html) {
       return picture;
     });
     normalized = normalized.replace(/<link\b[^>]*\brel=["']preload["'][^>]*\bas=["']image["'][^>]*>/gi, (tag) => (
-      tag.replace(/\bimagesizes=(["'])[^"']*\1/i, `imagesizes="${HERO_IMAGE_SIZES}"`)
+      tag.replace(/\bimagesizes=(["'])[^"']*\1/i, `imagesizes="${heroSizes}"`)
     ));
   }
 
