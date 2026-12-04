@@ -678,9 +678,24 @@ function justifyPhotoRows() {
   });
 }
 
+// In justified rows a landscape beside a portrait is much wider than a column, so
+// each photograph's `sizes` follows its rendered width (after filtering and
+// resizing too). The browser then picks a file sharp enough for that width.
+function syncJustifiedImageSizes() {
+  if (!('ResizeObserver' in window)) return;
+  const observer = new ResizeObserver(entries => {
+    for (const entry of entries) {
+      const width = Math.ceil(entry.contentRect.width);
+      if (width > 0 && entry.target.sizes !== `${width}px`) entry.target.sizes = `${width}px`;
+    }
+  });
+  document.querySelectorAll('.gallery-grid.is-justified img').forEach(photo => observer.observe(photo));
+}
+
 enhanceImageViewer();
 enhanceGallery();
 justifyPhotoRows();
+syncJustifiedImageSizes();
 enhanceCollectionReturn();
 refreshLanguageLinks();
 window.siteReady = true;
