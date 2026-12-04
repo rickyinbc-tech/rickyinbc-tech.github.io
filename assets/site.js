@@ -683,9 +683,11 @@ function justifyPhotoRows() {
 // resizing too). The browser then picks a file sharp enough for that width.
 function syncJustifiedImageSizes() {
   if (!('ResizeObserver' in window)) return;
+  // Same phone rule as the HTML sizes: 3x screens get files for about 2.1x.
+  const phoneCap = () => (window.devicePixelRatio >= 2.5 && window.innerWidth <= 640 ? 0.7 : 1);
   const observer = new ResizeObserver(entries => {
     for (const entry of entries) {
-      const width = Math.ceil(entry.contentRect.width);
+      const width = Math.ceil(entry.contentRect.width * phoneCap());
       if (width > 0 && entry.target.sizes !== `${width}px`) entry.target.sizes = `${width}px`;
     }
   });

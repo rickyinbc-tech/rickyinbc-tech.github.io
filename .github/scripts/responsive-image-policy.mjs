@@ -1,30 +1,33 @@
 import { readFileSync } from "node:fs";
 
-export const FEATURE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 979px) calc(100vw - 64px), (max-width: 1284px) 64vw, 773px";
+// Phones at 3x density get files for about 2.1x (still sharper than the eye resolves
+// at arm's length); the opening photograph then is not starved by the rest of the page.
+
+export const FEATURE_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 979px) calc(100vw - 64px), (max-width: 1284px) 64vw, 773px";
 // Artwork pages stage the photograph across the content width, fitted to the
 // viewport height (landscape frames are at most ~1.6:1, so height bounds width).
-export const ARTWORK_FIGURE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 60px), (max-width: 900px) calc(96vw - 64px), min(calc(96vw - 64px), 1164px, calc((100vh - 380px) * 1.6))";
-export const HERO_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 979px) calc(100vw - 64px), (max-width: 1464px) calc(66vw - 69px), 860px";
+export const ARTWORK_FIGURE_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 60px) * 0.7), (max-width: 640px) calc(100vw - 60px), (max-width: 900px) calc(96vw - 64px), min(calc(96vw - 64px), 1164px, calc((100vh - 380px) * 1.6))";
+export const HERO_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 979px) calc(100vw - 64px), (max-width: 1464px) calc(66vw - 69px), 860px";
 // The homepage opening gives the photograph about two-thirds of the screen: the
 // image column is 2.4 of 3.4 parts beside the name, capped by viewport height
 // and by the photograph's own 1280px source width.
-export const HOME_HERO_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 979px) calc(100vw - 64px), (max-width: 1823px) calc(70.6vw - 74px), 1214px";
+export const HOME_HERO_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 979px) calc(100vw - 64px), (max-width: 1823px) calc(70.6vw - 74px), 1214px";
 export function heroImageSizes(html) {
   return /<body\b[^>]*class=["'][^"']*\bhome\b/i.test(html) ? HOME_HERO_IMAGE_SIZES : HERO_IMAGE_SIZES;
 }
 // The homepage milestone photograph hangs across the content width.
-export const MILESTONE_PLATE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc(100vw - 64px), 1220px";
-export const GALLERY_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 96px) / 2), 594px";
+export const MILESTONE_PLATE_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc(100vw - 64px), 1220px";
+export const GALLERY_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 96px) / 2), 594px";
 // Homepage series frames render two per row (one per row on phones).
-export const HOME_SERIES_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 96px) / 2), 594px";
-export const WORK_CARD_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1099px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
+export const HOME_SERIES_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 96px) / 2), 594px";
+export const WORK_CARD_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 1099px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
 // Homepage selection: an editorial sequence whose card roles set the rendered
 // width (lead plates ~70%, the portrait ~30%, collision pair half-width on phones,
 // and a closing pair at half width each).
-export const HOME_PLATE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) * 0.7), 834px";
-export const HOME_PORTRAIT_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) * 0.31), 364px";
-export const HOME_HALF_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) / 2), 598px";
-export const HOME_PAIR_IMAGE_SIZES = "(max-width: 379px) calc(100vw - 36px), (max-width: 640px) calc((100vw - 52px) / 2), (max-width: 1099px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
+export const HOME_PLATE_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) * 0.7), 834px";
+export const HOME_PORTRAIT_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) * 0.31), 364px";
+export const HOME_HALF_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 1284px) calc((100vw - 88px) / 2), 598px";
+export const HOME_PAIR_IMAGE_SIZES = "(max-width: 379px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 379px) calc(100vw - 36px), (max-width: 640px) and (min-resolution: 2.5dppx) calc(((100vw - 52px) / 2) * 0.7), (max-width: 640px) calc((100vw - 52px) / 2), (max-width: 1099px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
 export function workCardImageSizes(html, block) {
   if (/class="gallery-page"/.test(html)) return GALLERY_IMAGE_SIZES;
   if (/<body\b[^>]*class=["'][^"']*\bhome\b/i.test(html)) {
@@ -36,8 +39,8 @@ export function workCardImageSizes(html, block) {
   }
   return WORK_CARD_IMAGE_SIZES;
 }
-export const SUPPORT_CARD_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 1099px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
-export const ARCHIVE_IMAGE_SIZES = "(max-width: 640px) calc(100vw - 36px), (max-width: 900px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
+export const SUPPORT_CARD_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 1099px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
+export const ARCHIVE_IMAGE_SIZES = "(max-width: 640px) and (min-resolution: 2.5dppx) calc((100vw - 36px) * 0.7), (max-width: 640px) calc(100vw - 36px), (max-width: 900px) calc((100vw - 88px) / 2), (max-width: 1284px) calc((100vw - 112px) / 3), 391px";
 export const MODAL_IMAGE_SIZES = "(max-width: 900px) calc(100vw - 56px), (max-width: 1236px) calc(100vw - 360px), 876px";
 
 export const PHOTO_RESOLUTION_MANIFEST = JSON.parse(
