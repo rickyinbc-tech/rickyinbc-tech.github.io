@@ -45,6 +45,10 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      # deploy-pages sometimes lists the run's artifacts before the upload above is
+      # visible ("No artifacts named github-pages"); a short pause avoids that race.
+      - name: Wait for the uploaded artifact to be listed
+        run: sleep 20
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
