@@ -338,27 +338,38 @@ function enhanceGallery() {
   document.body.classList.add('gallery-enhanced');
   const filterButtons = [...filterRow.querySelectorAll('[data-filter]')];
   const filterItems = [...grid.children];
-  const search = document.createElement('div');
-  search.className = 'gallery-search';
-  const label = document.createElement('label');
-  label.htmlFor = 'gallery-search';
-  label.textContent = uiCopy.search;
-  const input = document.createElement('input');
-  Object.assign(input, { id: 'gallery-search', type: 'search', placeholder: uiCopy.placeholder, autocomplete: 'off' });
-  input.setAttribute('aria-controls', 'gallery-results');
+  // The search box and result count are in the page HTML (so nothing moves when this
+  // script runs); older copies of the page without them still get them here.
+  let search = filterRow.parentElement.querySelector('.gallery-search');
+  if (!search) {
+    search = document.createElement('div');
+    search.className = 'gallery-search';
+    const label = document.createElement('label');
+    label.htmlFor = 'gallery-search';
+    label.textContent = uiCopy.search;
+    const field = document.createElement('input');
+    Object.assign(field, { id: 'gallery-search', type: 'search', placeholder: uiCopy.placeholder, autocomplete: 'off' });
+    field.setAttribute('aria-controls', 'gallery-results');
+    search.append(label, field);
+    filterRow.before(search);
+  }
+  const input = search.querySelector('input');
   grid.id = 'gallery-results';
-  search.append(label, input);
-  filterRow.before(search);
-  const status = document.createElement('p');
-  status.className = 'gallery-status';
-  status.setAttribute('role', 'status');
-  status.setAttribute('aria-live', 'polite');
-  status.setAttribute('aria-atomic', 'true');
-  const summary = document.createElement('div');
-  summary.className = 'gallery-summary';
-  const clear = document.createElement('button');
-  clear.type = 'button'; clear.className = 'gallery-reset'; clear.textContent = uiCopy.reset;
-  summary.append(status, clear); filterRow.after(summary);
+  let summary = filterRow.parentElement.querySelector('.gallery-summary');
+  if (!summary) {
+    summary = document.createElement('div');
+    summary.className = 'gallery-summary';
+    const statusNode = document.createElement('p');
+    statusNode.className = 'gallery-status';
+    statusNode.setAttribute('role', 'status');
+    statusNode.setAttribute('aria-live', 'polite');
+    statusNode.setAttribute('aria-atomic', 'true');
+    const clearNode = document.createElement('button');
+    clearNode.type = 'button'; clearNode.className = 'gallery-reset'; clearNode.textContent = uiCopy.reset;
+    summary.append(statusNode, clearNode); filterRow.after(summary);
+  }
+  const status = summary.querySelector('.gallery-status');
+  const clear = summary.querySelector('.gallery-reset');
   const empty = document.createElement('div');
   empty.className = 'gallery-empty';
   const message = document.createElement('p');

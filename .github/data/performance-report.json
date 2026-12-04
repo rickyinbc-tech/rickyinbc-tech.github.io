@@ -4,7 +4,7 @@
   "measured": {
     "maxHtmlBytes": 41835,
     "siteCssBytes": 48097,
-    "siteJsBytes": 23942,
+    "siteJsBytes": 24167,
     "largestResponsiveImageBytes": 366596,
     "maxMissingImageDimensions": 0,
     "maxMissingImageSizes": 0
@@ -44,15 +44,15 @@
     },
     {
       "file": "zh-hans/works/index.html",
-      "bytes": 26102
+      "bytes": 26576
     },
     {
       "file": "zh-hant/works/index.html",
-      "bytes": 26000
+      "bytes": 26474
     },
     {
       "file": "selected-works/index.html",
-      "bytes": 25898
+      "bytes": 26369
     },
     {
       "file": "zh-hans/index.html",
