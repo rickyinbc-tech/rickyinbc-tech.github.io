@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "pass",
   "measured": {
-    "maxHtmlBytes": 41507,
+    "maxHtmlBytes": 41494,
     "siteCssBytes": 48097,
     "siteJsBytes": 23874,
     "largestResponsiveImageBytes": 366596,
@@ -20,7 +20,7 @@
   "largestHtml": [
     {
       "file": "awards-recognition/index.html",
-      "bytes": 41507
+      "bytes": 41494
     },
     {
       "file": "zh-hant/awards/index.html",
@@ -28,7 +28,7 @@
     },
     {
       "file": "zh-hans/awards/index.html",
-      "bytes": 38184
+      "bytes": 38171
     },
     {
       "file": "projects/travel/index.html",
@@ -40,7 +40,7 @@
     },
     {
       "file": "index.html",
-      "bytes": 27421
+      "bytes": 27374
     },
     {
       "file": "zh-hans/works/index.html",
