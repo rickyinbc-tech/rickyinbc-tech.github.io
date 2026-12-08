@@ -204,6 +204,10 @@ for (const file of await htmlFiles()) {
   for (const pattern of implementationCommentaryPatterns) {
     if (pattern.test(html)) errors.push(`${relative}: contains public implementation commentary`);
   }
+  // 郭文棣 is one name: a line-break hint inside it lets the name split across lines and breaks it up for search.
+  if (/郭(?:<wbr\s*\/?>)+文|文(?:<wbr\s*\/?>)+棣/.test(html)) {
+    errors.push(`${relative}: splits the Chinese name 郭文棣 with a <wbr> line-break hint`);
+  }
 
   if (/<\/source>/i.test(html)) errors.push(`${relative}: contains an invalid closing source tag`);
   for (const tag of featureImageTags(html)) {
