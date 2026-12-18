@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "pass",
   "measured": {
-    "maxHtmlBytes": 41835,
+    "maxHtmlBytes": 41815,
     "siteCssBytes": 48097,
     "siteJsBytes": 24167,
     "largestResponsiveImageBytes": 366596,
@@ -20,43 +20,43 @@
   "largestHtml": [
     {
       "file": "awards-recognition/index.html",
-      "bytes": 41835
+      "bytes": 41815
     },
     {
       "file": "zh-hant/awards/index.html",
-      "bytes": 38695
+      "bytes": 38675
     },
     {
       "file": "zh-hans/awards/index.html",
-      "bytes": 38534
+      "bytes": 38514
     },
     {
       "file": "projects/travel/index.html",
-      "bytes": 35548
+      "bytes": 35528
     },
     {
       "file": "projects/nepal-documentary/index.html",
-      "bytes": 35306
+      "bytes": 35286
     },
     {
       "file": "index.html",
-      "bytes": 29043
+      "bytes": 29152
     },
     {
       "file": "zh-hans/works/index.html",
-      "bytes": 26485
+      "bytes": 26465
     },
     {
       "file": "zh-hant/works/index.html",
-      "bytes": 26383
+      "bytes": 26363
     },
     {
       "file": "selected-works/index.html",
-      "bytes": 26369
+      "bytes": 26349
     },
     {
       "file": "zh-hans/index.html",
-      "bytes": 25610
+      "bytes": 25590
     }
   ],
   "largestResponsiveImages": [
