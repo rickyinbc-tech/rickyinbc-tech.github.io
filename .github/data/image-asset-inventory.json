@@ -3,7 +3,7 @@
   "summary": {
     "pages": 184,
     "uniquePrimarySources": 68,
-    "imageUses": 674,
+    "imageUses": 677,
     "missingDimensions": 0,
     "missingSizes": 0
   },
@@ -564,26 +564,32 @@
       "pages": [
         "selected-works/index.html",
         "series/ritual/index.html",
+        "works/dragon-night-festival/index.html",
         "zh-hans/series/ritual/index.html",
+        "zh-hans/works/dragon-night-festival/index.html",
         "zh-hans/works/index.html",
         "zh-hant/series/ritual/index.html",
+        "zh-hant/works/dragon-night-festival/index.html",
         "zh-hant/works/index.html"
       ],
       "deliverySources": [
-        "/assets/optimized-v2/art/festival-dragon-1200.webp"
+        "/assets/optimized-v2/art/festival-dragon-1200.webp",
+        "/assets/optimized-v2/art/festival-dragon-1280.webp"
       ],
-      "uses": 6,
+      "uses": 9,
       "altVariants": [
-        "A festival dragon surrounded by a dense crowd at night.",
-        "Night festival with dragon and glowing wheels.",
-        "夜間節慶人群圍繞舞龍，旁邊亮起圓形燈飾。",
-        "夜间街道上，插满燃香的火龙在密集人群中舞动。"
+        "Tai Hang fire dragon covered in joss sticks winding through a packed Hong Kong street at night.",
+        "Tai Hang fire dragon covered in joss sticks winding through a packed street behind two glowing dragon pearls, with photographers at the barriers.",
+        "夜間街道擠滿人群，插滿線香的大坑火龍跟隨兩顆發光的龍珠前進。",
+        "夜间街道挤满人群，插满线香的大坑火龙跟随两颗发光的龙珠前进。",
+        "插满线香的大坑火龙在挤满人群的街道上蜿蜒前进，前方有两颗发光的龙珠，摄影者站在栏杆旁。",
+        "插滿線香的大坑火龍在擠滿人群的街道上蜿蜒前進，前方有兩顆發光的龍珠，攝影者站在欄杆旁。"
       ],
       "declaredWidths": [
         1280
       ],
-      "responsiveUses": 6,
-      "lazyUses": 6,
+      "responsiveUses": 9,
+      "lazyUses": 9,
       "eagerUses": 0,
       "resolutionStatus": "genuine-source-adequate",
       "sourceWidth": 1280,
@@ -617,11 +623,12 @@
       ],
       "uses": 18,
       "altVariants": [
-        "A fire dragon procession moving through a Hong Kong street at night.",
         "Crowded Hong Kong night festival with a fire dragon procession and smoke.",
-        "Fire dragon procession in Hong Kong.",
+        "Head of the Tai Hang fire dragon and two dragon pearls, covered in burning joss sticks and blurred by movement above the crew.",
         "煙霧中的火龍隊伍穿過香港夜間街道，四周擠滿人群。",
-        "香港夜间街道上，插满燃香的火龙龙头在人群中快速舞动。"
+        "香港夜间街道上，插满燃香的火龙龙头在人群中快速舞动。",
+        "香港大坑夜間，插滿線香的火龍龍頭與兩顆龍珠在人群上方快速舞動。",
+        "香港大坑夜间，插满线香的火龙龙头与两颗龙珠在人群上方快速舞动。"
       ],
       "declaredWidths": [
         1280
@@ -1699,9 +1706,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Infrared garden path with pavilion and person.",
-        "一名人物走在园林小径上，亭台与浅色叶片构成背景。",
-        "一名人物走在園林小徑上，亭台與淺色葉片構成背景。"
+        "Infrared view of stone steps leading to a thatched pavilion among pale trees.",
+        "石阶通往茅顶凉亭，低角度阳光穿过浅色树叶。",
+        "石階通往茅頂涼亭，低角度陽光穿過淺色樹葉。"
       ],
       "declaredWidths": [
         1800

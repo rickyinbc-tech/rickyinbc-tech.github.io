@@ -40,23 +40,23 @@
     },
     {
       "file": "index.html",
-      "bytes": 29152
+      "bytes": 29210
     },
     {
       "file": "zh-hans/works/index.html",
-      "bytes": 26465
-    },
-    {
-      "file": "zh-hant/works/index.html",
-      "bytes": 26363
+      "bytes": 26607
     },
     {
       "file": "selected-works/index.html",
-      "bytes": 26349
+      "bytes": 26523
+    },
+    {
+      "file": "zh-hant/works/index.html",
+      "bytes": 26517
     },
     {
       "file": "zh-hans/index.html",
-      "bytes": 25590
+      "bytes": 25605
     }
   ],
   "largestResponsiveImages": [
