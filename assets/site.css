@@ -614,10 +614,18 @@ html[lang^="zh"] .home .hero h1 { min-height: 0; }
    sideways, image beside text); text notes take the room. Short display lines
    wrap evenly in all three languages. */
 h3, .lead, .hero-copy, .work-caption strong { text-wrap: balance; }
+/* A photograph in a figure card fills its column: no browser default figure margin. */
+figure.proof-card { margin: 0; }
 /* Chinese display lines break only between words: pages mark word boundaries with
    <wbr>, keep-all removes every other break, and balance evens the lines. */
 :lang(zh) :is(h1, h2, h3, .lead, .hero-copy, .work-caption strong, .button) { word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }
 @media (min-width: 1100px) {
+  /* Project photographs stay three across, as on the English pages. */
+  .proof-grid:not(.split *):has(> figure.proof-card:nth-child(4)) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 24px; }
+  /* Ten photographs: three, three, then four across, so no row ends with a single card. */
+  .gallery-grid:not(.is-justified):has(> :nth-child(10):last-child) { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .gallery-grid:not(.is-justified):has(> :nth-child(10):last-child) > * { grid-column: span 4; }
+  .gallery-grid:not(.is-justified):has(> :nth-child(10):last-child) > :nth-child(n+7) { grid-column: span 3; }
   :is(.notes-grid, .proof-grid, .source-grid):not(.split *):has(> :nth-child(3):last-child),
   :is(.notes-grid, .proof-grid, .source-grid):not(.split *):has(> :nth-child(6):last-child),
   :is(.notes-grid, .proof-grid, .source-grid):not(.split *):has(> :nth-child(9):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }

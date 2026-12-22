@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "pages": 184,
+    "pages": 187,
     "uniquePrimarySources": 68,
-    "imageUses": 677,
+    "imageUses": 698,
     "missingDimensions": 0,
     "missingSizes": 0
   },
@@ -20,9 +20,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Ricky Kwok receiving the champion award at the HKU light-pollution photography competition presentation.",
-        "郭文棣在香港大学光污染摄影比赛颁奖典礼领取冠军奖项",
-        "郭文棣在香港大學光污染攝影比賽頒獎典禮領取冠軍獎項"
+        "Ricky Kwok holding the presentation cheque for a student-group photography championship, 25 April 2015.",
+        "郭文棣在2015年4月25日的摄影比赛颁奖典礼上，手持学生组冠军支票。",
+        "郭文棣在2015年4月25日的攝影比賽頒獎典禮上，手持學生組冠軍支票。"
       ],
       "declaredWidths": [
         1920
@@ -39,29 +39,36 @@
       "pages": [
         "index.html",
         "series/ritual/index.html",
+        "works/ancestral-kitchen-light/index.html",
+        "works/terraces-at-golden-hour/index.html",
+        "works/village-ritual-photography/index.html",
         "zh-hans/index.html",
         "zh-hans/series/ritual/index.html",
+        "zh-hans/works/ancestral-kitchen-light/index.html",
+        "zh-hans/works/terraces-at-golden-hour/index.html",
+        "zh-hans/works/village-ritual-photography/index.html",
         "zh-hant/index.html",
-        "zh-hant/series/ritual/index.html"
+        "zh-hant/series/ritual/index.html",
+        "zh-hant/works/ancestral-kitchen-light/index.html",
+        "zh-hant/works/terraces-at-golden-hour/index.html",
+        "zh-hant/works/village-ritual-photography/index.html"
       ],
       "deliverySources": [
+        "/assets/art/ancestral-kitchen-light.jpg",
         "/assets/optimized-v2/art/ancestral-kitchen-light-1000.webp"
       ],
-      "uses": 6,
+      "uses": 15,
       "altVariants": [
-        "A warm shaft of light inside a rustic kitchen.",
-        "Old kitchen with smoke and warm light.",
-        "暖色光束穿过烟雾，照进昏暗的祖屋厨房。",
-        "暖色光束穿過煙霧，照進樸素的鄉村廚房。",
-        "祖屋厨房内穿过烟雾的暖光",
-        "祖屋廚房內穿過煙霧的暖光"
+        "Elder in a red head wrap standing in smoke and window light beside a brick stove, with a second person crouching by the fire.",
+        "窗光穿过烟雾，头缠红布的长者站在砖灶旁，另一人蹲在炉火边。",
+        "窗光穿過煙霧，頭纏紅布的長者站在磚灶旁，另一人蹲在爐火邊。"
       ],
       "declaredWidths": [
         1800
       ],
-      "responsiveUses": 6,
-      "lazyUses": 6,
-      "eagerUses": 0,
+      "responsiveUses": 15,
+      "lazyUses": 12,
+      "eagerUses": 3,
       "resolutionStatus": "genuine-higher-original",
       "sourceWidth": 1800,
       "sourceHeight": 1168
@@ -101,12 +108,9 @@
       ],
       "uses": 24,
       "altVariants": [
-        "Hong Kong light trails and skyscrapers at night.",
-        "Hong Kong light trails at night.",
-        "Hong Kong skyscrapers and buses with sweeping light trails at night.",
-        "Hong Kong skyscrapers and traffic light trails at night.",
-        "香港中银大厦与巴士之间延伸出夜间交通光轨。",
-        "香港夜間高樓與巴士之間掠過彎曲的交通光軌。"
+        "Red and white light trails curve past buses on a wet road in Central, Hong Kong, below the lit Bank of China Tower and the old bank building.",
+        "香港中环夜景，红白车轨掠过湿滑路面上的巴士，后方是亮灯的中银大厦，右方是旧中国银行大厦。",
+        "香港中環夜景，紅白車軌掠過濕滑路面上的巴士，後方是亮燈的中銀大廈，右方是舊中國銀行大廈。"
       ],
       "declaredWidths": [
         1280
@@ -146,10 +150,9 @@
       ],
       "uses": 18,
       "altVariants": [
-        "A vertical blue water column and droplet suspended against a blue background.",
-        "Blue water column.",
-        "垂直藍色水柱與水滴懸浮在藍色背景前。",
-        "蓝色背景前，一道水柱直立，水滴悬在顶端上方。"
+        "Blue column of water with a round drop about to separate from its tip.",
+        "蓝色水柱顶端，一颗圆形水滴即将脱离。",
+        "藍色水柱頂端，一顆圓形水滴即將脫離。"
       ],
       "declaredWidths": [
         1280
@@ -166,17 +169,20 @@
       "pages": [
         "selected-works/index.html",
         "series/ritual/index.html",
+        "works/ancestral-kitchen-light/index.html",
         "works/blue-hour-river-stage/index.html",
         "works/night-fishermen/index.html",
         "works/terraces-at-golden-hour/index.html",
         "works/village-ritual-photography/index.html",
         "zh-hans/series/ritual/index.html",
+        "zh-hans/works/ancestral-kitchen-light/index.html",
         "zh-hans/works/blue-hour-river-stage/index.html",
         "zh-hans/works/index.html",
         "zh-hans/works/night-fishermen/index.html",
         "zh-hans/works/terraces-at-golden-hour/index.html",
         "zh-hans/works/village-ritual-photography/index.html",
         "zh-hant/series/ritual/index.html",
+        "zh-hant/works/ancestral-kitchen-light/index.html",
         "zh-hant/works/blue-hour-river-stage/index.html",
         "zh-hant/works/index.html",
         "zh-hant/works/night-fishermen/index.html",
@@ -187,21 +193,17 @@
         "/assets/art/blue-hour-cormorant-fishermen.jpg",
         "/assets/optimized-v2/art/blue-hour-cormorant-fishermen-800.webp"
       ],
-      "uses": 21,
+      "uses": 24,
       "altVariants": [
-        "Cormorant fishermen on a river at blue hour with warm lamps reflected in the water.",
-        "Cormorant fishermen on bamboo rafts in blue light.",
-        "Cormorant fishermen on bamboo rafts under blue evening light.",
-        "蓝调暮色中，鸬鹚、渔民与暖色灯火分布在河面竹筏上。",
-        "蓝调暮色中，鸬鹚渔民站在竹筏上。",
-        "藍調暮色中，鸕鶿漁民站在竹筏上。",
-        "藍調暮色中，鸕鶿漁民站在竹筏上，暖燈倒映河面。"
+        "Two cormorant fishermen with lanterns on bamboo rafts at blue hour, with birds around them and steep hills behind.",
+        "蓝调时刻的河面上，两名鸬鹚渔民提灯坐在竹筏上，身边有几只鸬鹚，背后是陡峭山影。",
+        "藍調時刻的河面上，兩名鸕鶿漁民提燈坐在竹筏上，身邊有幾隻鸕鶿，背後是陡峭山影。"
       ],
       "declaredWidths": [
         800
       ],
-      "responsiveUses": 21,
-      "lazyUses": 15,
+      "responsiveUses": 24,
+      "lazyUses": 18,
       "eagerUses": 6,
       "resolutionStatus": "source-limited-with-display-resample",
       "sourceWidth": 800,
@@ -227,11 +229,9 @@
       ],
       "uses": 9,
       "altVariants": [
-        "A boxer with water exploding over his head against a dark background.",
-        "Boxer wearing gloves as water explodes over his head like a crown.",
-        "Boxer with water exploding over head.",
-        "戴黑色拳套的拳手站在深色背景前，頭頂冰塊爆裂成水花。",
-        "黑色背景前，戴拳套的拳手头顶爆开一圈水花。"
+        "Shouting boxer with raised gloves as water bursts over his head in the shape of a crown.",
+        "拳手举起拳套、闭眼呐喊，头顶的水爆开成冠冕形状。",
+        "拳手舉起拳套、閉眼吶喊，頭頂的水爆開成冠冕形狀。"
       ],
       "declaredWidths": [
         1280
@@ -258,12 +258,9 @@
       ],
       "uses": 6,
       "altVariants": [
-        "Candle flame and wax erupting into fragments against black.",
-        "Candle struck with water.",
-        "烛火与蜡在黑色背景前爆裂成碎片。",
-        "燃燒的紅色蠟燭旁，水花與兩段粉紅色圓柱在黑色背景前凝結。",
-        "燭火與蠟在黑色背景前爆裂成碎片。",
-        "黑色背景前，折断的红蜡烛撞向燃烧的蜡烛，水花四散。"
+        "Lit red candle snapping into pieces while its flame keeps burning.",
+        "点燃的红蜡烛断成数截，火焰仍在燃烧。",
+        "點燃的紅蠟燭斷成數截，火焰仍在燃燒。"
       ],
       "declaredWidths": [
         1280
@@ -290,12 +287,9 @@
       ],
       "uses": 6,
       "altVariants": [
-        "Chalk exploding.",
-        "White chalk bursting into fragments and blue dust against black.",
-        "白色粉笔在黑色背景前碎裂，碎块与蓝色粉尘向右飞散。",
-        "白色粉笔在黑色背景前碎裂，碎片与蓝色粉尘向外飞散。",
-        "白色粉筆在黑色背景前碎裂，碎片與粉塵向右飛散。",
-        "白色粉筆在黑色背景前碎裂，碎片與藍色粉塵向外飛散。"
+        "White stick of chalk shattering above its reflection, with fragments and dust flying to the right.",
+        "白色粉笔在倒影上方碎裂，碎片与粉尘向右飞散。",
+        "白色粉筆在倒影上方碎裂，碎片與粉塵向右飛散。"
       ],
       "declaredWidths": [
         1280
@@ -357,22 +351,9 @@
       ],
       "uses": 47,
       "altVariants": [
-        "A cigarette breaking into ash and blue smoke against a black background.",
-        "Ash and blue smoke exploding from cigarettes against a dark background.",
-        "Cigarettes breaking apart in a blue high-speed impact photograph.",
-        "Cigarettes exploding into ash and blue smoke against a black background.",
-        "Cigarettes exploding into ash and blue smoke against a dark background.",
-        "Cigarettes exploding into ash and blue smoke.",
-        "香烟在蓝色烟雾中碎裂成灰烬",
-        "香烟在黑色背景前碎裂，灰烬与蓝烟向外散开",
-        "香烟碎裂，灰烬与蓝烟在黑色背景前向外散开。",
-        "香烟裂成灰烬、碎片与蓝烟的完整画面",
-        "香煙在藍色煙霧中碎裂成灰燼",
-        "香煙在黑色背景前碎裂，灰燼與藍煙向外散開",
-        "香煙在黑色背景前碎裂，灰燼與藍煙向外散開。",
-        "香煙碎裂，灰燼與藍煙在黑色背景前向外散開。",
-        "香煙裂成灰燼、碎片與藍煙的完整畫面",
-        "黑色背景前，香烟碎裂成灰烬、碎片与蓝烟。"
+        "Five burning cigarettes snap in two as tobacco, ash and blue smoke fly across a black background.",
+        "五支燃烧中的香烟同时折断，烟丝、灰烬与蓝烟在黑色背景前横飞。",
+        "五支燃燒中的香煙同時折斷，煙絲、灰燼與藍煙在黑色背景前橫飛。"
       ],
       "declaredWidths": [
         1280
@@ -458,11 +439,9 @@
       ],
       "uses": 12,
       "altVariants": [
-        "A fish interrupted by an explosion of coloured powder against black.",
-        "Fish hit by coloured powder.",
-        "Three fish-shaped forms hit by red, yellow, and green powder against black.",
-        "三個懸掛物體受撞擊，紅、黃、綠色粉末在黑色背景前爆開。",
-        "黑色背景前，红黄绿三袋粉末受冲击后向外爆散。"
+        "Three hanging water balloons, red, yellow and green, burst in a row against a black background.",
+        "紅、黃、綠三個吊起的水氣球在黑色背景前接連爆破。",
+        "红、黄、绿三个吊起的水气球在黑色背景前接连爆破。"
       ],
       "declaredWidths": [
         1280
@@ -498,15 +477,9 @@
       ],
       "uses": 15,
       "altVariants": [
-        "Divers entering a pool.",
-        "Divers streaking in motion over a swimming pool.",
-        "Swimmers diving in sequence through spray and motion blur.",
-        "多名泳手依次跃入水中，在水花与动态模糊中形成斜向节奏。",
-        "多名泳手依次躍入水中，在水花與動態模糊中形成斜向節奏。",
-        "多名跳水者躍向泳池，動態模糊形成層疊軌跡。",
-        "跳水者以动态模糊轨迹依次落向蓝色泳池。",
-        "跳水者在泳池上留下动态轨迹",
-        "跳水者在泳池上留下動態軌跡"
+        "Row of swimmers diving off the starting edge, with the pool and crowd blurred by motion.",
+        "多名泳手从池边跃出，排成斜线，泳池与观众被动态模糊。",
+        "多名泳手從池邊躍出，排成斜線，泳池與觀眾被動態模糊。"
       ],
       "declaredWidths": [
         1280
@@ -543,11 +516,9 @@
       ],
       "uses": 15,
       "altVariants": [
-        "An egg cracking with shell and liquid fragments suspended against black.",
-        "Egg cracking with shell and liquid fragments suspended against black.",
-        "Egg cracking.",
-        "雞蛋在黑色背景前破裂，蛋殼與液體碎片懸浮半空。",
-        "黑色背景前，蛋壳破裂，液体与碎片悬在空中。"
+        "Brown egg cracking open, with shell, egg white and yolk bursting out against a dark background.",
+        "褐色雞蛋爆裂，蛋殼、蛋白與蛋黃在深色背景前噴出。",
+        "褐色鸡蛋爆裂，蛋壳、蛋白与蛋黄在深色背景前喷出。"
       ],
       "declaredWidths": [
         1280
@@ -623,10 +594,7 @@
       ],
       "uses": 18,
       "altVariants": [
-        "Crowded Hong Kong night festival with a fire dragon procession and smoke.",
         "Head of the Tai Hang fire dragon and two dragon pearls, covered in burning joss sticks and blurred by movement above the crew.",
-        "煙霧中的火龍隊伍穿過香港夜間街道，四周擠滿人群。",
-        "香港夜间街道上，插满燃香的火龙龙头在人群中快速舞动。",
         "香港大坑夜間，插滿線香的火龍龍頭與兩顆龍珠在人群上方快速舞動。",
         "香港大坑夜间，插满线香的火龙龙头与两颗龙珠在人群上方快速舞动。"
       ],
@@ -677,18 +645,9 @@
       ],
       "uses": 27,
       "altVariants": [
-        "A fishpond worker standing among nets and fish during a harvest in Hong Kong.",
-        "Workers in waterproof clothing harvesting fish from a Hong Kong fishpond.",
-        "Workers in waterproof clothing harvesting fish from a Hong Kong pond.",
-        "Workers in waterproof clothing harvesting fish from a pond.",
-        "工人在香港魚塘收魚的勞動現場",
-        "工人在香港鱼塘收鱼的劳动现场",
-        "工人穿着防水衣物，在香港鱼塘收鱼。",
-        "工人穿着防水衣物，在香港鱼塘的渔网间收鱼。",
-        "工人穿著防水衣物，在香港魚塘以漁網收魚。",
-        "工人穿著防水衣物，在香港魚塘收魚。",
-        "香港魚塘內工人收魚的完整場景",
-        "香港鱼塘内工人收鱼的完整场景"
+        "Two workers in waders carry a blue tub beside a Hong Kong fishpond while another gathers a net in the water.",
+        "香港魚塘邊，兩名穿防水衣的工人抬著藍色大桶，另一人在水中收網。",
+        "香港鱼塘边，两名穿防水衣的工人抬着蓝色大桶，另一人在水中收网。"
       ],
       "declaredWidths": [
         1800
@@ -734,12 +693,9 @@
       ],
       "uses": 24,
       "altVariants": [
-        "A flower breaking into petals and fragments against a black background.",
-        "A pink flower bursting apart with fragments moving through black space.",
-        "Flower breaking apart.",
-        "Pink flower bursting apart with fragments and dust against a black background.",
-        "粉紅花朵在黑色背景前爆裂，花瓣與碎片向外飛散。",
-        "黑色背景前，粉红花朵爆裂成花瓣、碎片与粉尘。"
+        "Pink flower torn open on one side, with petals and green fragments flying across a black background.",
+        "粉紅花朵從一側爆開，花瓣與綠色碎片飛過黑色背景。",
+        "粉红花朵从一侧爆开，花瓣与绿色碎片飞过黑色背景。"
       ],
       "declaredWidths": [
         1280
@@ -787,15 +743,9 @@
       ],
       "uses": 25,
       "altVariants": [
-        "A dark green water droplet hovering above a liquid surface against a bright green field.",
-        "A dark green water droplet hovering over a liquid surface.",
-        "Dark green water droplet hovering above a liquid surface against a bright green field.",
-        "Green water droplet.",
-        "Green water form suspended against a dark background in a high-speed photographic study.",
-        "亮绿色背景前，深绿色水滴悬在液面上方。",
-        "深綠色水滴懸於液面上方",
-        "深綠色水滴懸於液面上方，置於明亮綠色背景前。",
-        "深绿色水滴悬于液面上方"
+        "Dark green water drop held above the surface by a thin thread of liquid, against bright green.",
+        "鮮綠色背景前，深綠色水滴以一線液體連著水面。",
+        "鲜绿色背景前，深绿色水滴以一线液体连着水面。"
       ],
       "declaredWidths": [
         1280
@@ -812,18 +762,21 @@
       "pages": [
         "series/index.html",
         "series/ritual/index.html",
+        "works/ancestral-kitchen-light/index.html",
         "works/blue-hour-river-stage/index.html",
         "works/dragon-night-festival/index.html",
         "works/night-fishermen/index.html",
         "works/village-ritual-photography/index.html",
         "zh-hans/series/index.html",
         "zh-hans/series/ritual/index.html",
+        "zh-hans/works/ancestral-kitchen-light/index.html",
         "zh-hans/works/blue-hour-river-stage/index.html",
         "zh-hans/works/dragon-night-festival/index.html",
         "zh-hans/works/night-fishermen/index.html",
         "zh-hans/works/village-ritual-photography/index.html",
         "zh-hant/series/index.html",
         "zh-hant/series/ritual/index.html",
+        "zh-hant/works/ancestral-kitchen-light/index.html",
         "zh-hant/works/blue-hour-river-stage/index.html",
         "zh-hant/works/dragon-night-festival/index.html",
         "zh-hant/works/night-fishermen/index.html",
@@ -834,19 +787,17 @@
         "/assets/optimized-v2/art/hearth-ritual-1000.webp",
         "/assets/optimized-v2/art/hearth-ritual-1200.webp"
       ],
-      "uses": 18,
+      "uses": 21,
       "altVariants": [
-        "Women around a fire.",
-        "Women cooking around a hearth in a dark wooden room.",
-        "Women gathered around a hearth in a dark wooden room.",
-        "女子们围坐在昏暗木屋的炉火旁。",
-        "女子們圍坐在昏暗木屋的爐火旁。"
+        "Three women in red jackets cooking over a wood fire in a dark wooden room.",
+        "昏暗木屋內，三名穿紅衣的女子圍著柴火煮食。",
+        "昏暗木屋内，三名穿红衣的女子围着柴火煮食。"
       ],
       "declaredWidths": [
         1800
       ],
-      "responsiveUses": 15,
-      "lazyUses": 12,
+      "responsiveUses": 18,
+      "lazyUses": 15,
       "eagerUses": 6,
       "resolutionStatus": "genuine-higher-original",
       "sourceWidth": 1800,
@@ -883,11 +834,9 @@
       ],
       "uses": 21,
       "altVariants": [
-        "Black-and-white view of Hong Kong skyscrapers and cranes seen through vertical bars.",
-        "Construction cranes and Hong Kong towers seen through a foreground barrier in monochrome.",
-        "Hong Kong cranes through bars.",
-        "黑白影像中，香港高樓與建築吊臂隔著垂直欄杆排列。",
-        "黑白画面中，香港高楼与建筑吊臂隔着前景竖栏交错。"
+        "Black-and-white view through vertical bars of tower cranes in front of the Hong Kong skyline, with Two IFC and the Bank of China Tower.",
+        "黑白照片，隔着垂直铁栏望见建筑吊臂与维港对岸的香港天际线，包括国际金融中心二期及中银大厦。",
+        "黑白照片，隔著垂直鐵欄望見建築吊臂與維港對岸的香港天際線，包括國際金融中心二期及中銀大廈。"
       ],
       "declaredWidths": [
         1280
@@ -911,9 +860,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Fisheye Hong Kong street.",
-        "魚眼視角下的香港街道與戲劇性的黃昏天空。",
-        "鱼眼视角下，香港街道与建筑围绕黄昏天空弯曲。"
+        "Fisheye view of Lui Seng Chun, a curved corner shophouse in Mong Kok, lit up at dusk with traffic trails on the right.",
+        "魚眼鏡頭下的旺角雷生春，轉角的弧形唐樓在黃昏亮起燈光，右方有車流光軌。",
+        "鱼眼镜头下的旺角雷生春，转角的弧形唐楼在黄昏亮起灯光，右方有车流光轨。"
       ],
       "declaredWidths": [
         1280
@@ -956,12 +905,9 @@
       ],
       "uses": 21,
       "altVariants": [
-        "A pack of racehorses and jockeys turning tightly on a dirt track.",
-        "A tightly grouped pack of racehorses turning on a track.",
-        "A tightly packed group of racehorses and riders turning at speed.",
-        "Horse racing pack.",
-        "赛马与骑师在跑道弯位密集挤靠，扬起尘土。",
-        "馬群與騎師在跑道彎位密集奔馳。"
+        "Racehorses and jockeys in bright silks lean through a turn on the dirt track at Sha Tin Racecourse, Hong Kong.",
+        "沙田馬場泥地賽道上，身穿鮮豔綵衣的騎師與賽馬在彎位緊密奔馳，揚起泥土。",
+        "沙田马场泥地赛道上，身穿鲜艳彩衣的骑师与赛马在弯位紧密奔驰，扬起泥土。"
       ],
       "declaredWidths": [
         1800
@@ -1045,23 +991,9 @@
       ],
       "uses": 40,
       "altVariants": [
-        "Fisheye view of illuminated Hong Kong signboards and residential buildings surrounding the night sky.",
-        "Hong Kong neon signs and residential buildings surrounding a dark sky.",
-        "Hong Kong neon signs surrounding dark sky.",
-        "Illuminated Hong Kong signboards and residential buildings surrounding the night sky.",
-        "Illuminated Mong Kok signboards and residential buildings surrounding the night sky.",
-        "Low-angle fisheye photograph of Hong Kong neon signs and residential buildings around a dark sky.",
-        "Low-angle fisheye photograph of illuminated advertising signs and residential buildings around the Mong Kok night sky.",
-        "Low-angle fisheye photograph of illuminated signs and residential buildings in Mong Kok at night.",
-        "Low-angle fisheye view of illuminated signs and residential buildings around the Mong Kok night sky.",
-        "《光染民居》完整构图：旺角招牌与住宅围绕夜空",
-        "低角度魚眼影像中，旺角夜空四周是發光招牌與住宅樓宇。",
-        "低角度魚眼影像中，旺角發光招牌與住宅樓宇圍繞夜空。",
+        "Low-angle fisheye view of illuminated signs and residential buildings closing in around the Mong Kok night sky.",
         "低角度魚眼影像，旺角夜空四周是發光廣告招牌與住宅樓宇。",
-        "低角度鱼眼影像中，旺角发光招牌与住宅楼宇围绕夜空。",
-        "低角度鱼眼影像，旺角夜空四周是发光广告招牌与住宅楼宇。",
-        "旺角招牌与住宅围绕夜空的鱼眼影像",
-        "旺角招牌與住宅圍繞夜空的魚眼影像"
+        "低角度鱼眼影像，旺角夜空四周是发光广告招牌与住宅楼宇。"
       ],
       "declaredWidths": [
         1280
@@ -1095,11 +1027,9 @@
       ],
       "uses": 12,
       "altVariants": [
-        "A dense water collision illuminated in saturated magenta.",
-        "Magenta liquid collision.",
-        "Magenta liquid column with small droplets suspended in a saturated pink field.",
-        "洋紅色液柱與細小水滴懸浮在飽和粉紅背景前。",
-        "饱和洋红背景前，液体水柱与细小水滴悬在空中。"
+        "Splash of liquid folding over itself in saturated magenta, with loose drops around it.",
+        "洋紅色液體翻起成摺疊的水幕，四周有水滴飛散。",
+        "洋红色液体翻起成折叠的水幕，四周有水滴飞散。"
       ],
       "declaredWidths": [
         1280
@@ -1139,14 +1069,9 @@
       ],
       "uses": 18,
       "altVariants": [
-        "Two fishermen at night holding glowing lamps beside dark mountains and water.",
-        "Two fishermen at night with glowing lamps and dark mountains behind them.",
-        "Two fishermen holding glowing lamps beside a river at night.",
-        "Two night fishermen with lanterns.",
-        "兩名漁民夜間提著發光燈籠，背後是河面與暗色山影。",
-        "夜色中两名渔民手持灯火",
-        "夜色中兩名漁民手持燈火",
-        "夜色中，两名渔民在河边举着暖色灯火，背后是暗色山峰。"
+        "Two fishermen in straw hats, one holding a fish and the other a bright lantern, beside a bamboo raft and a cormorant.",
+        "夜色中，两名戴竹笠的渔民一人提着鱼，一人举着灯，身旁是竹筏与鸬鹚。",
+        "夜色中，兩名戴竹笠的漁民一人提著魚，一人舉著燈，身旁是竹筏與鸕鶿。"
       ],
       "declaredWidths": [
         1800
@@ -1180,11 +1105,9 @@
       ],
       "uses": 12,
       "altVariants": [
-        "A falling orange droplet almost touching a rising peak of water.",
-        "Orange droplet suspended above a small liquid peak against an orange background.",
-        "Orange water droplet.",
-        "橙色水滴懸在向上隆起的液面尖端上方。",
-        "橙色背景前，下坠水滴几乎触及升起的液体尖峰。"
+        "Orange drop falling towards a second drop at the tip of a rising peak of liquid.",
+        "橙色水滴落向升起的液峰，峰頂正形成另一顆水滴。",
+        "橙色水滴落向升起的液峰，峰顶正形成另一颗水滴。"
       ],
       "declaredWidths": [
         1280
@@ -1200,12 +1123,18 @@
       "source": "/assets/art/rice-terraces-golden-hour.jpg",
       "pages": [
         "biography/index.html",
+        "series/ritual/index.html",
+        "works/ancestral-kitchen-light/index.html",
         "works/coil-field/index.html",
         "works/terraces-at-golden-hour/index.html",
         "zh-hans/biography/index.html",
+        "zh-hans/series/ritual/index.html",
+        "zh-hans/works/ancestral-kitchen-light/index.html",
         "zh-hans/works/coil-field/index.html",
         "zh-hans/works/terraces-at-golden-hour/index.html",
         "zh-hant/biography/index.html",
+        "zh-hant/series/ritual/index.html",
+        "zh-hant/works/ancestral-kitchen-light/index.html",
         "zh-hant/works/coil-field/index.html",
         "zh-hant/works/terraces-at-golden-hour/index.html"
       ],
@@ -1213,21 +1142,17 @@
         "/assets/art/rice-terraces-golden-hour.jpg",
         "/assets/optimized-v2/art/rice-terraces-golden-hour-1000.webp"
       ],
-      "uses": 9,
+      "uses": 15,
       "altVariants": [
-        "Golden rice terraces with figures walking.",
-        "Golden rice terraces with small figures walking through reflective fields.",
-        "Rice terraces reflecting golden light across a mountain slope.",
-        "金色天光映在山坡梯田水面上，细小行人穿行其间。",
-        "金色时分的梯田与行人",
-        "金色時分的梯田與行人",
-        "金色梯田沿山坡層疊，細小人影走過反光田面。"
+        "Three people with baskets on their backs walk along flooded rice terraces at Longji, Guangxi, in golden light.",
+        "金色暖光下，三名背着竹篓的行人走过广西龙脊注满水的梯田。",
+        "金色暖光下，三名背著竹簍的行人走過廣西龍脊注滿水的梯田。"
       ],
       "declaredWidths": [
         1800
       ],
-      "responsiveUses": 9,
-      "lazyUses": 6,
+      "responsiveUses": 15,
+      "lazyUses": 12,
       "eagerUses": 3,
       "resolutionStatus": "genuine-higher-original",
       "sourceWidth": 1800,
@@ -1245,9 +1170,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Children racing in sacks near brick buildings.",
-        "孩子們在磚牆建築旁參加麻包競賽。",
-        "砖屋旁，孩子们套着麻袋向前竞赛。"
+        "Four children jumping in a sack race in front of an old brick house.",
+        "四个孩子在旧砖屋前参加麻袋跳赛。",
+        "四個孩子在舊磚屋前參加麻包袋跳賽。"
       ],
       "declaredWidths": [
         1280
@@ -1306,11 +1231,9 @@
       ],
       "uses": 15,
       "altVariants": [
-        "Pedestrians beside street art.",
-        "Pedestrians walking past a wall mural whose painted figures mirror their movement.",
-        "People walking beside black-and-white street art figures painted on a wall.",
-        "行人走过黑白墙画，画中人物与他们同向前进。",
-        "行人走過黑白街頭壁畫，畫中人物與步伐互相呼應。"
+        "Four pedestrians walk past a white wall painted with four marching cooks, one carrying a Tong Chong Street Market flag.",
+        "四名行人走过白墙，与墙上四个列队前进的手绘厨师步伐一致，其中一个厨师举着糖厂街市集的旗帜。",
+        "四名行人走過白牆，與牆上四個列隊前進的手繪廚師步伐一致，其中一個廚師舉著糖廠街市集的旗幟。"
       ],
       "declaredWidths": [
         1280
@@ -1354,15 +1277,9 @@
       ],
       "uses": 27,
       "altVariants": [
-        "Blurred swimmers across a pool.",
-        "Blurred swimmers moving across a pool.",
-        "Multiple swimmers blurred into painterly strokes across a pool.",
-        "Multiple swimmers blurred into painterly strokes across a turquoise pool.",
-        "Swimmers blurred into layered colour and water across racing lanes.",
-        "多名泳手在泳池中化成層疊色彩與水花。",
-        "多名泳手被动态模糊化成泳池上的绘画般线条。",
-        "多名泳手被动态模糊化成蓝绿色泳池上的层叠色彩与水花。",
-        "多名泳手被動態模糊化成泳池上的繪畫般線條。"
+        "Swimmers blurred into streaks of colour and white water between blue and white lane ropes.",
+        "泳手在蓝白泳线之间，化成一道道色彩与白色水花。",
+        "泳手在藍白泳線之間，化成一道道色彩與白色水花。"
       ],
       "declaredWidths": [
         1280
@@ -1408,15 +1325,9 @@
       ],
       "uses": 24,
       "altVariants": [
-        "Swimmers diving in sequence over coloured lane lines.",
-        "Swimmers diving in sequence.",
-        "Swimmers diving into lanes in a vertical sequence.",
-        "Swimmers diving into pool lanes in a descending vertical sequence.",
-        "Swimmers diving into pool lanes in sequence.",
-        "多名泳手依次起跳入水的垂直构图",
-        "多名泳手依次起跳入水的垂直構圖",
-        "多名泳手依次越过彩色泳线起跳入水，形成下降序列。",
-        "多名泳手依次躍入泳道，形成垂直起跳序列。"
+        "Swimmers in neighbouring lanes dive into a pool one below another at the 5th Hong Kong Games, from the pool deck down to a splash.",
+        "第五屆全港運動會泳賽，相鄰泳道的泳手由上而下依次躍入水中，排成一道斜線。",
+        "第五届全港运动会泳赛，相邻泳道的泳手由上而下依次跃入水中，排成一道斜线。"
       ],
       "declaredWidths": [
         1280
@@ -1440,9 +1351,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Elders and children laughing.",
-        "乡村房屋前，长者与孩子们一起开怀大笑。",
-        "長者與孩子在鄉村場景中一同歡笑。"
+        "Two elders and three children laughing together outside a village house.",
+        "两名长者与三个孩子在村屋外一同大笑。",
+        "兩名長者與三個孩子在村屋外一同大笑。"
       ],
       "declaredWidths": [
         1800
@@ -1475,15 +1386,9 @@
       ],
       "uses": 12,
       "altVariants": [
-        "Yellow water arc with droplets suspended mid-air.",
-        "Yellow water arc.",
-        "Yellow water column and droplets suspended against a luminous yellow field.",
-        "明亮黄色背景前，黄色水柱与多颗水滴悬在空中。",
-        "黃色水弧與多顆水滴懸浮在深色背景前。",
-        "黃色水弧與懸浮水滴",
-        "黃色水柱與多顆水滴懸浮在明亮黃色背景前。",
-        "黄色水弧与悬浮水滴",
-        "黄色背景前，弧形水流与数颗水滴悬在空中。"
+        "Yellow liquid rising in a curved column with loose drops around it.",
+        "黃色液體升起成彎曲水柱，四周懸浮著水滴。",
+        "黄色液体升起成弯曲水柱，四周悬浮着水滴。"
       ],
       "declaredWidths": [
         1280
@@ -1507,9 +1412,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Racehorses rounding a green turf track in a dense pack.",
-        "密集馬群沿綠色草地賽道轉彎。",
-        "密集马群沿绿色草地赛道转弯。"
+        "Field of Hong Kong racehorses rounding a bend on a green turf track.",
+        "香港賽馬沿綠色草地賽道轉彎，馬群緊密相連。",
+        "香港赛马沿绿色草地赛道转弯，马群紧密相连。"
       ],
       "declaredWidths": [
         1800
@@ -1567,9 +1472,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Racehorses passing below a large screen at a Hong Kong racecourse.",
-        "香港賽場上的馬匹從大型屏幕下方跑過。",
-        "香港赛场上的马匹从大型屏幕下方跑过。"
+        "Racehorses running beneath the giant screen at Sha Tin Racecourse, Hong Kong.",
+        "賽馬在香港沙田馬場的大型屏幕下方跑過。",
+        "赛马在香港沙田马场的大型屏幕下方跑过。"
       ],
       "declaredWidths": [
         1800
@@ -1619,9 +1524,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Racehorses entering a turn on a dark track surface.",
-        "馬群沿深色跑道進入彎位，馬頭與欄杆形成弧線。",
-        "马群沿深色跑道进入弯位，马头与栏杆形成弧线。"
+        "Racehorses and jockeys in bright silks lean through a turn on the dirt track at Sha Tin Racecourse, Hong Kong.",
+        "沙田馬場泥地賽道上，身穿鮮豔綵衣的騎師與賽馬在彎位緊密奔馳，揚起泥土。",
+        "沙田马场泥地赛道上，身穿鲜艳彩衣的骑师与赛马在弯位紧密奔驰，扬起泥土。"
       ],
       "declaredWidths": [
         1800
@@ -1645,9 +1550,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Infrared photograph of a pavilion framed by trees.",
-        "紅外線影像中的亭台被樹木環繞。",
-        "红外线影像中的亭台被树木环绕。"
+        "Infrared photograph of the pavilion bridge at Nan Lian Garden, Hong Kong, framed by trees.",
+        "南莲园池亭桥的红外线影像，两旁树木环绕。",
+        "南蓮園池亭橋的紅外線影像，兩旁樹木環繞。"
       ],
       "declaredWidths": [
         1800
@@ -1675,14 +1580,9 @@
       ],
       "uses": 9,
       "altVariants": [
-        "Hong Kong garden and temple architecture photographed in infrared colour.",
-        "Infrared view of a garden pond with red bridge and foliage.",
-        "紅外線庭園池塘中，紅橋橫跨水面，四周樹葉呈淡色。",
-        "紅外線庭園池塘，紅橋橫跨水面，四周樹葉呈淡色。",
-        "紅橋跨過園林池塘，周圍葉片呈現紅外線色彩。",
-        "红外线庭园池塘中，红桥横跨水面，四周树叶呈淡色。",
-        "红外线庭园池塘，红桥横跨水面，四周树叶呈淡色。",
-        "红桥跨过园林池塘，周围叶片呈现红外线色彩。"
+        "Infrared view of a red arched bridge, rocks and a pond at Nan Lian Garden, Hong Kong.",
+        "南莲园池的红外线影像，红色拱桥横跨石景与水池，前景是黄叶。",
+        "南蓮園池的紅外線影像，紅色拱橋橫跨石景與水池，前景是黃葉。"
       ],
       "declaredWidths": [
         1800
@@ -1706,9 +1606,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Infrared view of stone steps leading to a thatched pavilion among pale trees.",
-        "石阶通往茅顶凉亭，低角度阳光穿过浅色树叶。",
-        "石階通往茅頂涼亭，低角度陽光穿過淺色樹葉。"
+        "Infrared view of stone steps leading to the thatched pavilion at Nan Lian Garden, Hong Kong, in low sunlight.",
+        "南莲园池草亭的红外线影像，石阶通往茅顶凉亭，低角度阳光穿过浅色树叶。",
+        "南蓮園池草亭的紅外線影像，石階通往茅頂涼亭，低角度陽光穿過淺色樹葉。"
       ],
       "declaredWidths": [
         1800
@@ -1732,9 +1632,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Infrared photograph of temple roofs and trees.",
-        "寺庙屋顶与树木在红外线影像中形成层次。",
-        "寺廟屋頂與樹木在紅外線影像中形成層次。"
+        "Infrared photograph of golden roofs and white Guanyin statues on the hillside of Western Monastery, Tsuen Wan.",
+        "荃湾西方寺的红外线影像，金色屋顶后方，山坡上立着白色观音像。",
+        "荃灣西方寺的紅外線影像，金色屋頂後方，山坡上立著白色觀音像。"
       ],
       "declaredWidths": [
         1800
@@ -1758,9 +1658,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Infrared view of ornate garden architecture and pale trees.",
-        "园林建筑细节与浅色树叶，在红外线色彩中互相映照。",
-        "園林建築細節與淺色樹葉，在紅外線色彩中互相映照。"
+        "Infrared photograph of a painted hall with yellow lanterns at Western Monastery, Tsuen Wan, below pink-toned trees.",
+        "荃湾西方寺殿堂的红外线影像，彩绘屋簷下挂着黄色灯笼，树叶呈粉红色调。",
+        "荃灣西方寺殿堂的紅外線影像，彩繪屋簷下掛著黃色燈籠，樹葉呈粉紅色調。"
       ],
       "declaredWidths": [
         1800
@@ -1784,9 +1684,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Infrared photograph of a pagoda under blue sky.",
-        "宝塔立于蓝天下，周围树叶呈现红外线色调。",
-        "寶塔立於藍天下，周圍樹葉呈現紅外線色調。"
+        "Infrared photograph of the nine-storey pagoda at Western Monastery, Tsuen Wan, under a blue sky.",
+        "荃湾西方寺九层万佛宝塔的红外线影像，宝塔立于蓝天下。",
+        "荃灣西方寺九層萬佛寶塔的紅外線影像，寶塔立於藍天下。"
       ],
       "declaredWidths": [
         1800
@@ -1810,9 +1710,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Man cooking skewers in a small kitchen.",
-        "男子在小厨房中烹调串烧，抬头望向镜头。",
-        "男子在小廚房中烹調串燒，抬頭望向鏡頭。"
+        "Man in a blue shirt smiling as he cuts meat beside a balance scale in Nepal.",
+        "穿蓝衬衫的男子一边微笑，一边在天平旁切肉。",
+        "穿藍襯衫的男子一邊微笑，一邊在天平旁切肉。"
       ],
       "declaredWidths": [
         1800
@@ -1836,9 +1736,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Children sitting on concrete steps.",
-        "孩子们坐在水泥台阶上，彼此靠近。",
-        "孩子們坐在水泥台階上，彼此靠近。"
+        "Boy hugging a younger girl on stone steps in Nepal while a toddler looks on.",
+        "男孩在石阶上抱着小女孩，身后的幼童望向镜头。",
+        "男孩在石階上抱著小女孩，身後的幼童望向鏡頭。"
       ],
       "declaredWidths": [
         1800
@@ -1862,9 +1762,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Mother holding a crying child outdoors.",
-        "母亲在户外抱着哭泣的孩子。",
-        "母親在戶外抱著哭泣的孩子。"
+        "Woman in a green scarf holding a crying child outdoors in Nepal.",
+        "披綠色圍巾的女子在戶外抱著哭泣的孩子。",
+        "披绿色围巾的女子在户外抱着哭泣的孩子。"
       ],
       "declaredWidths": [
         1201
@@ -1888,9 +1788,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Woman holding a child close outdoors.",
-        "女子在柔和光線中把孩子擁在懷裡。",
-        "女子在柔和光线中把孩子拥在怀里。"
+        "Woman in a pink scarf smiling at the young child in her arms in Nepal.",
+        "披粉紅圍巾的女子微笑望著懷中的幼童。",
+        "披粉红围巾的女子微笑望着怀中的幼童。"
       ],
       "declaredWidths": [
         1800
@@ -1918,12 +1818,9 @@
       ],
       "uses": 9,
       "altVariants": [
-        "Young girl in a red shawl seated beside a green-framed window.",
-        "Young girl wearing a red shawl near a window.",
-        "披紅色披肩的女孩站在窗邊。",
-        "披紅色披肩的女孩站在窗邊，望向鏡頭。",
-        "披红色披肩的女孩站在窗边。",
-        "披红色披肩的女孩站在窗边，望向镜头。"
+        "Girl wrapped in a dark red shawl beside a green-framed window in Nepal.",
+        "披深紅色披肩的女孩坐在綠色窗框旁，望向鏡頭。",
+        "披深红色披肩的女孩坐在绿色窗框旁，望向镜头。"
       ],
       "declaredWidths": [
         1800
@@ -1947,9 +1844,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Child standing in an open yard near buildings.",
-        "孩子站在建筑物旁的空地上。",
-        "孩子站在建築物旁的空地上。"
+        "Girl in a patterned dress standing on the grass with her hands to her mouth in Nepal.",
+        "身穿花紋連身裙的女孩站在草地上，雙手掩著嘴。",
+        "身穿花纹连身裙的女孩站在草地上，双手掩着嘴。"
       ],
       "declaredWidths": [
         1800
@@ -1973,9 +1870,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Man working with a suspended sack at a market.",
-        "市场工人处理悬起的袋子，呈现重量与平衡。",
-        "市場工人處理懸起的袋子，呈現重量與平衡。"
+        "Man standing beside a large white sack hanging from a weighing scale in a scrapyard in Nepal.",
+        "男子站在吊秤上的大白袋旁，身后堆满废料与塑胶桶。",
+        "男子站在吊秤上的大白袋旁，身後堆滿廢料與塑膠桶。"
       ],
       "declaredWidths": [
         1800
@@ -1999,9 +1896,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Woman seated against a weathered wall.",
-        "女子坐在斑駁牆面前，紅色衣物與灰色背景形成對比。",
-        "女子坐在斑驳墙面前，红色衣物与灰色背景形成对比。"
+        "Woman in a red patterned blouse standing in front of a weathered house in Nepal.",
+        "身穿紅色花紋上衣的女子站在斑駁的屋前。",
+        "身穿红色花纹上衣的女子站在斑驳的屋前。"
       ],
       "declaredWidths": [
         1800
@@ -2025,9 +1922,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Elderly person using a walker on a road.",
-        "長者使用助行架沿道路前行。",
-        "长者使用助行架沿道路前行。"
+        "Elderly woman with a walking frame beside a road in Nepal.",
+        "年長女子扶著助行架，走在路旁。",
+        "年长女子扶着助行架，走在路旁。"
       ],
       "declaredWidths": [
         1800
@@ -2051,9 +1948,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "A boy shaving a seated man outdoors.",
-        "男孩在戶外為坐著的男子剃鬚。",
-        "男孩在户外为坐着的男子剃须。"
+        "Young barber shaving a man outdoors in Nepal.",
+        "年輕理髮師在戶外替男子刮臉。",
+        "年轻理发师在户外替男子刮脸。"
       ],
       "declaredWidths": [
         1800
@@ -2077,9 +1974,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Elderly woman in pink clothing looking toward the camera.",
-        "穿粉紅色衣服的年長女子回望鏡頭。",
-        "穿粉红色衣服的年长女子回望镜头。"
+        "Elderly woman wrapped in a dark red shawl looking towards the camera in Nepal.",
+        "披深紅色披肩的年長女子望向鏡頭。",
+        "披深红色披肩的年长女子望向镜头。"
       ],
       "declaredWidths": [
         1800
@@ -2103,9 +2000,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Person standing by a red doorway in a dim interior.",
-        "人物站在昏暗室內的紅色門邊。",
-        "人物站在昏暗室内的红色门边。"
+        "Worker in a green respirator mask sweeping a blackened floor with a pink broom beside a red door.",
+        "戴綠色防毒口罩的工人站在紅色門邊，用粉紅色長掃帚清掃漆黑的地面。",
+        "戴绿色防毒面罩的工人站在红色门边，用粉红色长扫帚清扫漆黑的地面。"
       ],
       "declaredWidths": [
         1200
@@ -2129,9 +2026,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Workers harvesting fish from a pond.",
-        "渔塘工人在水中收鱼，渔网与工作台连结劳动动作。",
-        "漁塘工人在水中收魚，漁網與工作台連結勞動動作。"
+        "Two workers in waders carry a blue tub beside a Hong Kong fishpond while another gathers a net in the water.",
+        "香港魚塘邊，兩名穿防水衣的工人抬著藍色大桶，另一人在水中收網。",
+        "香港鱼塘边，两名穿防水衣的工人抬着蓝色大桶，另一人在水中收网。"
       ],
       "declaredWidths": [
         1800
@@ -2181,9 +2078,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Two people sitting among many woven baskets.",
-        "两人坐在大量编织竹篮之间。",
-        "兩人坐在大量編織竹籃之間。"
+        "Two men talking among dozens of woven baskets outside a metal-walled house.",
+        "两名男子坐在大量竹编篓子之间交谈。",
+        "兩名男子坐在大量竹編簍子之間交談。"
       ],
       "declaredWidths": [
         1800
@@ -2207,9 +2104,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Workers and fire inside a dark industrial foundry.",
-        "工人与火光出现在昏暗的铸造工场。",
-        "工人與火光出現在昏暗的鑄造工場。"
+        "Foundry workers pouring molten metal while flames run along the floor.",
+        "鑄造工場內，工人澆鑄金屬，地上火光躍動。",
+        "铸造工场内，工人浇铸金属，地上火光跃动。"
       ],
       "declaredWidths": [
         1800
@@ -2237,12 +2134,9 @@
       ],
       "uses": 6,
       "altVariants": [
-        "Boats on a river at dusk with karst mountains.",
-        "Fisher casting a net on a river at sunset beneath karst mountains.",
-        "夕阳下，渔民在喀斯特山峰前的河面撒网。",
-        "夕陽下，漁民在喀斯特山峰前的河面撒網。",
-        "黃昏河面上的船隻，背後是喀斯特山巒。",
-        "黄昏河面上的船只，背后是喀斯特山峦。"
+        "Fisherman casting a wide net from a bamboo raft on a river at sunset, with cormorants on board and karst peaks behind.",
+        "黃昏的河上，漁民在竹筏上撒網，筏上有鸕鶿，背後是喀斯特山峰。",
+        "黄昏的河上，渔民在竹筏上撒网，筏上有鸬鹚，背后是喀斯特山峰。"
       ],
       "declaredWidths": [
         1800
@@ -2266,9 +2160,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Two fishermen at night holding lanterns beside water.",
-        "两名渔人在夜间水边提着灯笼。",
-        "兩名漁人在夜間水邊提著燈籠。"
+        "Two fishermen in straw hats, one holding a fish and the other a bright lantern, beside a bamboo raft and a cormorant.",
+        "夜色中，两名戴竹笠的渔民一人提着鱼，一人举着灯，身旁是竹筏与鸬鹚。",
+        "夜色中，兩名戴竹笠的漁民一人提著魚，一人舉著燈，身旁是竹筏與鸕鶿。"
       ],
       "declaredWidths": [
         1800
@@ -2296,12 +2190,9 @@
       ],
       "uses": 9,
       "altVariants": [
-        "Golden rice terraces with people walking through reflective fields.",
-        "Three figures walking through sunlit, water-filled rice terraces.",
-        "金色梯田倒映天光，行人穿梭田間。",
-        "金色梯田倒映天光，行人穿梭田间。",
-        "金色梯田反射光線，小小人物穿行田間。",
-        "金色梯田反射光线，小小人物穿行田间。"
+        "Three people with baskets on their backs walk along flooded rice terraces at Longji, Guangxi, in golden light.",
+        "金色暖光下，三名背着竹篓的行人走过广西龙脊注满水的梯田。",
+        "金色暖光下，三名背著竹簍的行人走過廣西龍脊注滿水的梯田。"
       ],
       "declaredWidths": [
         1800
@@ -2325,9 +2216,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Women cooking around a hearth in a dark wooden room.",
-        "女子在昏暗木屋中围着炉火煮食。",
-        "女子在昏暗木屋中圍著爐火煮食。"
+        "Three women in red jackets cooking over a wood fire in a dark wooden room.",
+        "昏暗木屋內，三名穿紅衣的女子圍著柴火煮食。",
+        "昏暗木屋内，三名穿红衣的女子围着柴火煮食。"
       ],
       "declaredWidths": [
         1800
@@ -2351,9 +2242,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Warm shaft of light and smoke in a rustic kitchen.",
-        "温暖光束穿过乡村厨房中的烟雾。",
-        "溫暖光束穿過鄉村廚房中的煙霧。"
+        "Elder in a red head wrap standing in smoke and window light beside a brick stove, with a second person crouching by the fire.",
+        "窗光穿过烟雾，头缠红布的长者站在砖灶旁，另一人蹲在炉火边。",
+        "窗光穿過煙霧，頭纏紅布的長者站在磚灶旁，另一人蹲在爐火邊。"
       ],
       "declaredWidths": [
         1800
@@ -2377,9 +2268,9 @@
       ],
       "uses": 3,
       "altVariants": [
-        "Elders and children laughing in a village setting.",
-        "長者與孩子在村落中一同歡笑。",
-        "长者与孩子在村落中一同欢笑。"
+        "Two elders and three children laughing together outside a village house.",
+        "两名长者与三个孩子在村屋外一同大笑。",
+        "兩名長者與三個孩子在村屋外一同大笑。"
       ],
       "declaredWidths": [
         1800

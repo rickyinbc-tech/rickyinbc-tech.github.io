@@ -121,14 +121,20 @@ for (const file of await htmlFiles()) {
     const artworkTitle = html.match(/<h1>([\s\S]*?)<\/h1>/i)?.[1]?.replace(/<[^>]+>/g, "").trim();
     if (artworkTitle && language === "zh-Hant") {
       html = html.replace(
-        /<figcaption class="artwork-caption">[\s\S]*?<\/figcaption>/i,
-        `<figcaption class="artwork-caption">《${artworkTitle}》，郭文棣攝影。© Ricky Kwok。</figcaption>`,
+        /<figcaption class="artwork-caption">([\s\S]*?)<\/figcaption>/i,
+        // A caption that already names the work and its place is kept.
+        (tag, caption) => (caption.startsWith(`《${artworkTitle}》，`) && caption.endsWith("郭文棣攝影。© Ricky Kwok。")
+          ? tag
+          : `<figcaption class="artwork-caption">《${artworkTitle}》，郭文棣攝影。© Ricky Kwok。</figcaption>`),
       );
     }
     if (artworkTitle && language === "zh-Hans") {
       html = html.replace(
-        /<figcaption class="artwork-caption">[\s\S]*?<\/figcaption>/i,
-        `<figcaption class="artwork-caption">《${artworkTitle}》，郭文棣摄影。© Ricky Kwok。</figcaption>`,
+        /<figcaption class="artwork-caption">([\s\S]*?)<\/figcaption>/i,
+        // A caption that already names the work and its place is kept.
+        (tag, caption) => (caption.startsWith(`《${artworkTitle}》，`) && caption.endsWith("郭文棣摄影。© Ricky Kwok。")
+          ? tag
+          : `<figcaption class="artwork-caption">《${artworkTitle}》，郭文棣摄影。© Ricky Kwok。</figcaption>`),
       );
     }
     const figureStart = html.indexOf('<figure class="artwork-figure">');

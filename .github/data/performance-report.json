@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "status": "pass",
   "measured": {
-    "maxHtmlBytes": 41815,
-    "siteCssBytes": 48097,
-    "siteJsBytes": 24167,
+    "maxHtmlBytes": 42470,
+    "siteCssBytes": 48545,
+    "siteJsBytes": 24538,
     "largestResponsiveImageBytes": 366596,
     "maxMissingImageDimensions": 0,
     "maxMissingImageSizes": 0
@@ -20,43 +20,43 @@
   "largestHtml": [
     {
       "file": "awards-recognition/index.html",
-      "bytes": 41815
+      "bytes": 42470
     },
     {
       "file": "zh-hant/awards/index.html",
-      "bytes": 38675
+      "bytes": 39487
     },
     {
       "file": "zh-hans/awards/index.html",
-      "bytes": 38514
+      "bytes": 39300
     },
     {
       "file": "projects/travel/index.html",
-      "bytes": 35528
+      "bytes": 36231
     },
     {
       "file": "projects/nepal-documentary/index.html",
-      "bytes": 35286
+      "bytes": 35566
     },
     {
       "file": "index.html",
-      "bytes": 29210
-    },
-    {
-      "file": "zh-hans/works/index.html",
-      "bytes": 26607
+      "bytes": 30207
     },
     {
       "file": "selected-works/index.html",
-      "bytes": 26523
+      "bytes": 28397
+    },
+    {
+      "file": "zh-hans/works/index.html",
+      "bytes": 28253
     },
     {
       "file": "zh-hant/works/index.html",
-      "bytes": 26517
+      "bytes": 28253
     },
     {
-      "file": "zh-hans/index.html",
-      "bytes": 25605
+      "file": "projects/infrared-hong-kong/index.html",
+      "bytes": 27164
     }
   ],
   "largestResponsiveImages": [

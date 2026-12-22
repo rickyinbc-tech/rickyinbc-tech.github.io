@@ -331,6 +331,32 @@ const browseCopy = {
 };
 const uiCopy = browseCopy[analyticsLanguage] || browseCopy.en;
 
+// Where a visitor came from travels with their click, never in the page's own
+// links. Each photograph keeps one address, so search engines do not find
+// duplicate "?from=" copies of it.
+const linkContexts = new WeakMap();
+function carryContext(link, from) {
+  if (from) linkContexts.set(link, from); else linkContexts.delete(link);
+}
+['click', 'auxclick', 'contextmenu'].forEach(type => document.addEventListener(type, event => {
+  const link = event.target.closest?.('a[href]');
+  const from = link && linkContexts.get(link);
+  if (!from) return;
+  const url = new URL(link.href);
+  url.searchParams.set('from', from);
+  link.href = `${url.pathname}${url.search}${url.hash}`;
+}, true));
+// On arrival the context moves into this history entry: reload and Back still
+// have it, while the address bar (and anything copied from it) stays clean.
+const arrivedFrom = (() => {
+  const url = new URL(window.location.href);
+  const from = url.searchParams.get('from');
+  if (from === null) return window.history?.state?.from || null;
+  url.searchParams.delete('from');
+  window.history?.replaceState({ ...window.history.state, from }, '', url);
+  return from;
+})();
+
 function enhanceGallery() {
   const grid = document.querySelector('.gallery-page .gallery-grid');
   const filterRow = document.querySelector('.filter-row');
@@ -434,9 +460,8 @@ function refreshLanguageLinks() {
       if (state.query) url.searchParams.set('q', state.query); else url.searchParams.delete('q');
       url.hash = state.filter === 'all' ? '' : state.filter;
     }
-    const from = localizeCollection(new URL(window.location.href).searchParams.get('from'), language);
-    if (from) url.searchParams.set('from', from);
     link.href = `${url.pathname}${url.search}${url.hash}`;
+    carryContext(link, localizeCollection(arrivedFrom, language));
   });
 }
 function collectionItems() {
@@ -448,10 +473,7 @@ function refreshCollectionLinks() {
   const from = safeCollection(window.location.href);
   if (!from) return;
   document.querySelectorAll('main .gallery-grid a[href]').forEach(link => {
-    if (!/\/works\/[a-z0-9-]+\/$/.test(link.pathname)) return;
-    const url = new URL(link.href);
-    url.searchParams.set('from', `${from.pathname}${from.search}${from.hash}`);
-    link.href = `${url.pathname}${url.search}${url.hash}`;
+    if (/\/works\/[a-z0-9-]+\/$/.test(link.pathname)) carryContext(link, `${from.pathname}${from.search}${from.hash}`);
   });
 }
 function enhanceCollectionReturn() {
@@ -487,7 +509,7 @@ function enhanceCollectionReturn() {
   const pagination = document.querySelector('.artwork-pagination');
   if (!data || !pagination) return;
   const model = JSON.parse(data.textContent);
-  const from = safeCollection(new URL(window.location.href).searchParams.get('from'));
+  const from = safeCollection(arrivedFrom);
   const back = document.querySelector('[data-archive-return]');
   if (from && back) {
     back.href = `${from.pathname}${from.search}${from.hash}`;
@@ -528,10 +550,9 @@ function enhanceCollectionReturn() {
   for (const [offset, text] of [[-1, uiCopy.previous], [1, uiCopy.next]]) {
     const item = items[index + offset];
     if (!item) continue;
-    const url = new URL(item.href, window.location.origin);
-    if (from) url.searchParams.set('from', `${from.pathname}${from.search}${from.hash}`);
     const link = document.createElement('a');
-    link.href = `${url.pathname}${url.search}`;
+    link.href = item.href;
+    carryContext(link, from && `${from.pathname}${from.search}${from.hash}`);
     link.className = offset < 0 ? 'sequence-previous' : 'sequence-next';
     link.rel = offset < 0 ? 'prev' : 'next';
     const small = document.createElement('small'); small.textContent = text;
@@ -579,7 +600,7 @@ function enhanceImageViewer() {
     controls.classList.toggle('is-single', sequence.length < 2);
     previous.disabled = index === 0; next.disabled = index === sequence.length - 1;
     detail.hidden = !record.link;
-    if (record.link) detail.href = record.link.href;
+    if (record.link) { detail.href = record.link.pathname; carryContext(detail, linkContexts.get(record.link)); }
   }
   function step(offset) {
     const nextIndex = index + offset;

@@ -29,6 +29,22 @@
   },
   "artworks": [
     {
+      "id": "ancestral-kitchen-light",
+      "canonicalPath": "/works/ancestral-kitchen-light/",
+      "primaryImage": {
+        "url": "/assets/art/ancestral-kitchen-light.jpg",
+        "width": 1800,
+        "height": 1168,
+        "mimeType": "image/jpeg"
+      },
+      "title": "Ancestral Kitchen Light",
+      "series": "Ritual",
+      "seriesPath": "/series/ritual/",
+      "alt": "Elder in a red head wrap standing in smoke and window light beside a brick stove, with a second person crouching by the fire.",
+      "caption": "Ancestral Kitchen Light, Ritual series. © Ricky Kwok.",
+      "recognition": "Commended, Youth, Culture, Sony World Photography Awards, 2015"
+    },
+    {
       "id": "bank-of-china-light-trails",
       "canonicalPath": "/works/bank-of-china-light-trails/",
       "primaryImage": {
@@ -40,8 +56,10 @@
       "title": "Bank of China Light Trails",
       "series": "City Light",
       "seriesPath": "/series/city-light/",
-      "alt": "Hong Kong skyscrapers and buses with sweeping light trails at night.",
-      "caption": "Bank of China Light Trails, City Light series. © Ricky Kwok."
+      "alt": "Red and white light trails curve past buses on a wet road in Central, Hong Kong, below the lit Bank of China Tower and the old bank building.",
+      "caption": "Bank of China Light Trails, Central, Hong Kong. City Light series. © Ricky Kwok.",
+      "contentLocation": "Central, Hong Kong",
+      "recognition": "Champion, secondary-school category, Youth Council “香港今色” photography competition, 2013; entered as 今昔中銀大廈"
     },
     {
       "id": "blue-column",
@@ -55,7 +73,7 @@
       "title": "Blue Column",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "A vertical blue water column and droplet suspended against a blue background.",
+      "alt": "Blue column of water with a round drop about to separate from its tip.",
       "caption": "Blue Column, Collision series. © Ricky Kwok."
     },
     {
@@ -70,7 +88,7 @@
       "title": "Blue Hour, River Stage",
       "series": "Ritual",
       "seriesPath": "/series/ritual/",
-      "alt": "Cormorant fishermen on a river at blue hour with warm lamps reflected in the water.",
+      "alt": "Two cormorant fishermen with lanterns on bamboo rafts at blue hour, with birds around them and steep hills behind.",
       "caption": "Blue Hour, River Stage, Ritual series. © Ricky Kwok."
     },
     {
@@ -85,7 +103,7 @@
       "title": "Breaking Point",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "An egg cracking with shell and liquid fragments suspended against black.",
+      "alt": "Brown egg cracking open, with shell, egg white and yolk bursting out against a dark background.",
       "caption": "Breaking Point, Collision series. © Ricky Kwok."
     },
     {
@@ -115,7 +133,7 @@
       "title": "Color Burst",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "A fish interrupted by an explosion of coloured powder against black.",
+      "alt": "Three hanging water balloons, red, yellow and green, burst in a row against a black background.",
       "caption": "Color Burst, Collision series. © Ricky Kwok."
     },
     {
@@ -130,8 +148,9 @@
       "title": "Cranes and Towers",
       "series": "City Light",
       "seriesPath": "/series/city-light/",
-      "alt": "Construction cranes and Hong Kong towers seen through a foreground barrier in monochrome.",
-      "caption": "Cranes and Towers, City Light series. © Ricky Kwok."
+      "alt": "Black-and-white view through vertical bars of tower cranes in front of the Hong Kong skyline, with Two IFC and the Bank of China Tower.",
+      "caption": "Cranes and Towers, Victoria Harbour, Hong Kong. City Light series. © Ricky Kwok.",
+      "contentLocation": "Victoria Harbour, Hong Kong"
     },
     {
       "id": "dragon-night-festival",
@@ -162,7 +181,7 @@
       "series": "Documentary",
       "projectPath": "/projects/hong-kong-fishpond-conservation/",
       "dateCreated": "2014",
-      "alt": "A fishpond worker standing among nets and fish during a harvest in Hong Kong.",
+      "alt": "Two workers in waders carry a blue tub beside a Hong Kong fishpond while another gathers a net in the water.",
       "caption": "Fishpond Harvest / 漁獲, Hong Kong, 2014. © Ricky Kwok.",
       "recognition": "Student Landscape Champion, Hong Kong Bird Watching Society's 2014 Hong Kong Fishpond Photography Competition"
     },
@@ -178,7 +197,7 @@
       "title": "Flower Impact",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "A flower breaking into petals and fragments against a black background.",
+      "alt": "Pink flower torn open on one side, with petals and green fragments flying across a black background.",
       "caption": "Flower Impact, Collision series. © Ricky Kwok."
     },
     {
@@ -193,7 +212,7 @@
       "title": "Green Orb",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "A dark green water droplet hovering above a liquid surface against a bright green field.",
+      "alt": "Dark green water drop held above the surface by a thin thread of liquid, against bright green.",
       "caption": "Green Orb, Collision series. © Ricky Kwok."
     },
     {
@@ -208,7 +227,7 @@
       "title": "Ice Crown",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "A boxer with water exploding over his head against a dark background.",
+      "alt": "Shouting boxer with raised gloves as water bursts over his head in the shape of a crown.",
       "caption": "Ice Crown, Collision series. © Ricky Kwok."
     },
     {
@@ -226,7 +245,7 @@
       "projectPath": "/projects/hong-kong-light-pollution/",
       "dateCreated": "2014",
       "contentLocation": "Mong Kok, Hong Kong",
-      "alt": "Low-angle fisheye photograph of illuminated advertising signs and residential buildings around the Mong Kok night sky.",
+      "alt": "Low-angle fisheye view of illuminated signs and residential buildings closing in around the Mong Kok night sky.",
       "caption": "Light Encroached Homes / 光染民居, Mong Kok, Hong Kong, 2014. © Ricky Kwok.",
       "recognition": "Champion, Light Pollution Photography Competition 2014, The University of Hong Kong; selected from 154 entries"
     },
@@ -242,7 +261,7 @@
       "title": "Magenta Collision",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "A dense water collision illuminated in saturated magenta.",
+      "alt": "Splash of liquid folding over itself in saturated magenta, with loose drops around it.",
       "caption": "Magenta Collision, Collision series. © Ricky Kwok."
     },
     {
@@ -257,7 +276,7 @@
       "title": "Night Fishermen",
       "series": "Ritual",
       "seriesPath": "/series/ritual/",
-      "alt": "Two fishermen holding glowing lamps beside a river at night.",
+      "alt": "Two fishermen in straw hats, one holding a fish and the other a bright lantern, beside a bamboo raft and a cormorant.",
       "caption": "Night Fishermen, Ritual series. © Ricky Kwok."
     },
     {
@@ -272,7 +291,7 @@
       "title": "Orange Droplet",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "A falling orange droplet almost touching a rising peak of water.",
+      "alt": "Orange drop falling towards a second drop at the tip of a rising peak of liquid.",
       "caption": "Orange Droplet, Collision series. © Ricky Kwok."
     },
     {
@@ -287,8 +306,9 @@
       "title": "Shunkan / Instant",
       "series": "Collision",
       "seriesPath": "/series/collision/",
-      "alt": "A cigarette breaking into ash and blue smoke against a black background.",
-      "caption": "Shunkan / Instant, Collision series. © Ricky Kwok."
+      "alt": "Five burning cigarettes snap in two as tobacco, ash and blue smoke fly across a black background.",
+      "caption": "Shunkan / Instant, Collision series. © Ricky Kwok.",
+      "recognition": "Winning photograph, PhotoBlog Photography Challenge #05: High Speed Photography, 2015"
     },
     {
       "id": "start-sequence",
@@ -302,8 +322,9 @@
       "title": "Start Sequence",
       "series": "Motion",
       "seriesPath": "/series/motion/",
-      "alt": "Swimmers diving in sequence over coloured lane lines.",
-      "caption": "Start Sequence, Motion series. © Ricky Kwok."
+      "alt": "Swimmers in neighbouring lanes dive into a pool one below another at the 5th Hong Kong Games, from the pool deck down to a splash.",
+      "caption": "Start Sequence, 5th Hong Kong Games, 2015. Motion series. © Ricky Kwok.",
+      "dateCreated": "2015"
     },
     {
       "id": "street-procession",
@@ -317,8 +338,9 @@
       "title": "Street Procession",
       "series": "City Light",
       "seriesPath": "/series/city-light/",
-      "alt": "Pedestrians walking past a wall mural whose painted figures mirror their movement.",
-      "caption": "Street Procession, City Light series. © Ricky Kwok."
+      "alt": "Four pedestrians walk past a white wall painted with four marching cooks, one carrying a Tong Chong Street Market flag.",
+      "caption": "Street Procession, Hong Kong. City Light series. © Ricky Kwok.",
+      "contentLocation": "Hong Kong"
     },
     {
       "id": "swimming-in-motion",
@@ -332,7 +354,7 @@
       "title": "Swimming in Motion",
       "series": "Motion",
       "seriesPath": "/series/motion/",
-      "alt": "Swimmers blurred into layered colour and water across racing lanes.",
+      "alt": "Swimmers blurred into streaks of colour and white water between blue and white lane ropes.",
       "caption": "Swimming in Motion, Motion series. © Ricky Kwok."
     },
     {
@@ -347,8 +369,10 @@
       "title": "Terraces at Golden Hour",
       "series": "Ritual",
       "seriesPath": "/series/ritual/",
-      "alt": "Rice terraces reflecting golden light across a mountain slope.",
-      "caption": "Terraces at Golden Hour, Ritual series. © Ricky Kwok."
+      "alt": "Three people with baskets on their backs walk along flooded rice terraces at Longji, Guangxi, in golden light.",
+      "caption": "Terraces at Golden Hour, Longji rice terraces, Guangxi, China. Ritual series. © Ricky Kwok.",
+      "contentLocation": "Longji rice terraces, Longsheng, Guangxi, China",
+      "recognition": "Honorable Mention, Nature / Landscape, Prix de la Photographie Paris (PX3), 2015; entered as Lung Sung Ladder field"
     },
     {
       "id": "the-pack",
@@ -362,8 +386,10 @@
       "title": "The Pack",
       "series": "Motion",
       "seriesPath": "/series/motion/",
-      "alt": "A tightly packed group of racehorses and riders turning at speed.",
-      "caption": "The Pack, Motion series. © Ricky Kwok."
+      "alt": "Racehorses and jockeys in bright silks lean through a turn on the dirt track at Sha Tin Racecourse, Hong Kong.",
+      "caption": "The Pack, Sha Tin Racecourse, Hong Kong. Motion series. © Ricky Kwok.",
+      "contentLocation": "Sha Tin Racecourse, Hong Kong",
+      "recognition": "Honorable Mention, Press / Sports, Prix de la Photographie Paris (PX3), 2015; one of five photographs entered as Horse racing in Hong Kong"
     }
   ],
   "imageSitemapCollections": [
