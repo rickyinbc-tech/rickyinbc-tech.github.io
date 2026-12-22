@@ -29,9 +29,13 @@ import { ASSET_VERSION, SHELL_VERSION } from "./site-shell.mjs";
 import { photographyScopeFindings } from "./photography-scope-policy.mjs";
 
 const ORIGIN = "https://rickykwok.com";
+// Structured data only, never a visible link. A profile qualifies when it is
+// his, links back to this site and carries no business or contact content.
 const VERIFIED_PERSON_PROFILES = new Set([
   "https://www.wikidata.org/wiki/Q141163341",
   "https://commons.wikimedia.org/wiki/Category:Ricky_Kwok",
+  "https://www.flickr.com/people/rickykwok_/",
+  "https://x.com/rickykwokphoto",
 ]);
 const STYLESHEET_URL = `/assets/site.min.css?v=${ASSET_VERSION}`;
 const SCRIPT_URL = `/assets/site.min.js?v=${ASSET_VERSION}`;
@@ -464,6 +468,15 @@ for (const [route, page] of indexableDocuments) {
   if (!hasPageSchema) errors.push(`${page.relative}: structured data has no page-level schema type for ${route}`);
 }
 
+// robots.txt keeps search engines in and AI training crawlers out.
+const robotsText = await readFile(path.join(repoRoot, "robots.txt"), "utf8");
+for (const engine of ["Googlebot", "Bingbot", "Baiduspider", "PetalBot", "YandexBot", "Applebot", "DuckDuckBot"]) {
+  if (new RegExp(`^User-agent:\\s*${engine}\\s*$`, "im").test(robotsText)) errors.push(`robots.txt: ${engine} must follow the open default group`);
+}
+for (const line of ["User-agent: GPTBot", "User-agent: Google-Extended", "User-agent: CCBot", "Content-Signal: search=yes,ai-train=no,use=reference", `Sitemap: ${ORIGIN}/sitemap.xml`, `Sitemap: ${ORIGIN}/image-sitemap.xml`]) {
+  if (!robotsText.split(/\r?\n/).includes(line)) errors.push(`robots.txt: missing "${line}"`);
+}
+
 let awardsItemUrlBaseline = null;
 for (const route of ["/awards-recognition/", "/zh-hant/awards/", "/zh-hans/awards/"]) {
   const page = indexableDocuments.get(route);
@@ -476,18 +489,18 @@ for (const route of ["/awards-recognition/", "/zh-hant/awards/", "/zh-hans/award
   const items = Array.isArray(resultList?.itemListElement) ? resultList.itemListElement : [];
   const positions = items.map((item) => Number(item.position));
   const itemUrls = items.map((item) => item.url || "").sort();
-  if (Number(resultList?.numberOfItems) !== 35 || items.length !== 35) {
-    errors.push(`${page.relative}: awards ItemList must contain exactly 35 documented competition results`);
+  if (Number(resultList?.numberOfItems) !== 37 || items.length !== 37) {
+    errors.push(`${page.relative}: awards ItemList must contain exactly 37 documented competition results`);
   }
   if (positions.some((position, index) => position !== index + 1)) {
-    errors.push(`${page.relative}: awards ItemList positions must run consecutively from 1 to 35`);
+    errors.push(`${page.relative}: awards ItemList positions must run consecutively from 1 to 37`);
   }
   if (awardsItemUrlBaseline === null) awardsItemUrlBaseline = itemUrls;
   else if (JSON.stringify(itemUrls) !== JSON.stringify(awardsItemUrlBaseline)) {
     errors.push(`${page.relative}: awards ItemList sources must remain semantically aligned across locales`);
   }
   if (items.some((item) => /Associate of the Royal Photographic Society|ARPS/i.test(item.name || ""))) {
-    errors.push(`${page.relative}: ARPS must remain outside the 35-result ItemList`);
+    errors.push(`${page.relative}: ARPS must remain outside the 37-result ItemList`);
   }
   const hsbc = items.find((item) => Number(item.position) === 21);
   if (!/(?:Children and Youth|兒童及青少年|儿童及青少年)/.test(hsbc?.name || "") || hsbc?.url !== "https://www.facebook.com/hsbcssphighlights/posts/892595200799004/") {
@@ -503,8 +516,8 @@ for (const route of ["/awards-recognition/", "/zh-hant/awards/", "/zh-hans/award
   const coreSection = page.html.match(/<section\b[^>]*\bid=["']core-record["'][^>]*>[\s\S]*?<\/section>/i)?.[0] || "";
   const expandedSection = page.html.match(/<section\b[^>]*\bid=["']expanded-record["'][^>]*>[\s\S]*?<\/section>/i)?.[0] || "";
   const newlyVerifiedSection = page.html.match(/<section\b[^>]*\bid=["']newly-verified["'][^>]*>[\s\S]*?<\/section>/i)?.[0] || "";
-  if ((coreSection.match(/<li\b/gi) || []).length !== 17) {
-    errors.push(`${page.relative}: visible core record must contain 17 results`);
+  if ((coreSection.match(/<li\b/gi) || []).length !== 19) {
+    errors.push(`${page.relative}: visible core record must contain 19 results`);
   }
   if ((expandedSection.match(/<li\b/gi) || []).length !== 14) {
     errors.push(`${page.relative}: visible expanded record must contain 14 results`);
@@ -515,8 +528,8 @@ for (const route of ["/awards-recognition/", "/zh-hant/awards/", "/zh-hans/award
   const visibleSupported = `${coreSection}${expandedSection}${newlyVerifiedSection}`;
   const aCount = (visibleSupported.match(/data-evidence=["']A["']/gi) || []).length;
   const bCount = (visibleSupported.match(/data-evidence=["']B["']/gi) || []).length;
-  if (aCount !== 25 || bCount !== 10) {
-    errors.push(`${page.relative}: visible evidence split must be exactly 25 A-grade and 10 B-grade results`);
+  if (aCount !== 27 || bCount !== 10) {
+    errors.push(`${page.relative}: visible evidence split must be exactly 27 A-grade and 10 B-grade results`);
   }
   for (const removedAttribute of ["data-open-lead", "data-unresolved-label", "data-exclusion"]) {
     if (page.html.includes(removedAttribute)) errors.push(`${page.relative}: removed public audit attribute remains: ${removedAttribute}`);
