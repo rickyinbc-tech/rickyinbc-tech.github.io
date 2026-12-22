@@ -513,6 +513,10 @@ for (const route of ["/awards-recognition/", "/zh-hant/awards/", "/zh-hans/award
       errors.push(`${page.relative}: page-specific citation is not linked: ${unlinked.replace(/<[^>]+>/g, "").trim()}`);
     }
   }
+  // Every stated total on the awards pages must match the list itself.
+  for (const [stated, total] of page.html.matchAll(/(?<![\d.])(\d+)\s*(?:documented (?:photography )?(?:competition )?results|Results\b|項(?:攝影)?比賽成果|项(?:摄影)?比赛成果)/g)) {
+    if (Number(total) !== items.length && !/<h2/.test(stated) && Number(total) > 30) errors.push(`${page.relative}: stated total "${stated}" does not match the ${items.length} listed results`);
+  }
   const coreSection = page.html.match(/<section\b[^>]*\bid=["']core-record["'][^>]*>[\s\S]*?<\/section>/i)?.[0] || "";
   const expandedSection = page.html.match(/<section\b[^>]*\bid=["']expanded-record["'][^>]*>[\s\S]*?<\/section>/i)?.[0] || "";
   const newlyVerifiedSection = page.html.match(/<section\b[^>]*\bid=["']newly-verified["'][^>]*>[\s\S]*?<\/section>/i)?.[0] || "";
